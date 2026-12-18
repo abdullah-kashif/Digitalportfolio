@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Channel Management Services in Pakistan | Mehwar</title>
+<meta name="claude:search" content="Mehwar digital media agency website, classic design (version 1). A multi-page agency site for a Karachi company offering video, subtitling, YouTube, social media, SMS and e-commerce services, with a switch to compare two design versions.">
+<meta name="description" content="YouTube channel management, VOD marketing, content distribution and monetization support for creators, TV channels and media houses in Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Noto+Nastaliq+Urdu:wght@500&amp;display=swap">
+<style>
+.theme{--bg:#FBF8F3;--surface:#FFFFFF;--band:#F4EEE6;--fg:#14161A;--t2:#454A52;--t3:#646A73;--line:#EEE8E0;--line2:#D6D0C6;--inv:#14161A;--hdr:rgba(251,248,243,0.8);--acc:#B33A0C;--orb:.42;transition:background-color .32s,color .32s}
+.theme[data-theme="dark"]{--bg:#0F1115;--surface:#181B21;--band:#14171C;--fg:#F2F0EA;--t2:#C4C8CF;--t3:#9AA0A8;--line:#2A2E36;--line2:#3A3F47;--inv:#1C1F26;--hdr:rgba(15,17,21,0.92);--acc:#FF8A5C}
+.theme[data-theme="dark"]{--orb:.22}
+.hdr{backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
+.orbs{position:absolute;inset:-80px -200px;pointer-events:none;z-index:0}
+.orb{position:absolute;width:480px;height:480px;border-radius:50%;filter:blur(90px);opacity:var(--orb);animation:drift 18s ease-in-out infinite alternate}
+.orb.o2{animation-duration:22s;animation-delay:-6s}.orb.o3{animation-duration:26s;animation-delay:-12s}
+@keyframes drift{0%{translate:0 0}50%{translate:40px -30px}100%{translate:-30px 20px}}
+.svc,.tilt3d{position:relative;transform-style:preserve-3d}
+.svc::before,.tilt3d::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c,#FF5A1F) 18%,transparent),transparent 65%)}
+.svc:hover::before,.tilt3d:hover::before{opacity:1}
+.svc>*,.tilt3d>*{position:relative}
+.scene{--s:260px;width:var(--s);height:var(--s);perspective:1100px;margin:24px auto 40px;position:relative}
+.scene::after{content:"";position:absolute;left:10%;right:10%;bottom:-56px;height:28px;border-radius:50%;background:radial-gradient(closest-side,rgba(20,22,26,.18),transparent);filter:blur(4px)}
+.tilt{width:100%;height:100%;transform-style:preserve-3d}
+.cube{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:cubespin 28s linear infinite}
+.scene:hover .cube{animation-play-state:paused}
+@keyframes cubespin{from{transform:rotateX(-16deg) rotateY(0deg)}to{transform:rotateX(-16deg) rotateY(360deg)}}
+.face{position:absolute;inset:0;border-radius:22px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;backface-visibility:hidden;-webkit-backface-visibility:hidden;color:var(--ic);background:color-mix(in srgb,var(--c) 16%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 38%,transparent);box-shadow:inset 0 0 48px color-mix(in srgb,var(--c) 14%,transparent)}
+.theme[data-theme="dark"] .face{color:var(--cl)}
+.face span{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;color:var(--fg)}
+.face small{font-family:'JetBrains Mono',monospace;font-size:13px}
+.f1{transform:translateZ(calc(var(--s) / 2))}.f2{transform:rotateY(90deg) translateZ(calc(var(--s) / 2))}.f3{transform:rotateY(180deg) translateZ(calc(var(--s) / 2))}
+.f4{transform:rotateY(-90deg) translateZ(calc(var(--s) / 2))}.f5{transform:rotateX(90deg) translateZ(calc(var(--s) / 2))}.f6{transform:rotateX(-90deg) translateZ(calc(var(--s) / 2))}
+@media (max-width:600px){.scene{--s:200px}}
+@media (prefers-reduced-motion:reduce){.orb{animation:none}.cube{animation:none;transform:rotateX(-16deg) rotateY(-32deg)}}
+.cur-on,.cur-on *{cursor:none!important}
+.cur-on input,.cur-on textarea,.cur-on select{cursor:text!important}
+.cur-dot,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:2147483000;border-radius:50%;opacity:0;transition:opacity .25s;mix-blend-mode:difference}
+.cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#FFFFFF}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:2px solid #FFFFFF;box-sizing:border-box;transition:opacity .25s,background-color .25s,border-color .25s}
+.cur-ring.is-hover{background:#FFFFFF;border-color:#FFFFFF}
+.theme input,.theme select,.theme textarea{color:var(--fg)}
+.theme[data-theme="dark"] .svc .arrow,.theme[data-theme="dark"] .svc > div:first-child > span:first-child{color:var(--cl,#FF4D4D)!important}
+.themebtn{transition:rotate .2s cubic-bezier(.2,0,0,1)}.themebtn:hover{rotate:-15deg}
+body{margin:0;background:#FBF8F3}
+a{color:var(--fg)}a:hover{color:var(--acc)}
+.svc{transition:translate .32s cubic-bezier(.2,0,0,1), box-shadow .32s, border-color .32s}
+.svc:hover{translate:0 -4px;box-shadow:0 12px 32px rgba(14,16,19,.08);border-color:var(--c)!important}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #FF5A1F;outline-offset:3px}
+.hdr{transition:box-shadow .32s,background .32s}
+.hdr.is-scrolled{box-shadow:0 6px 24px rgba(14,16,19,.08);background:rgba(245,243,238,.98)}
+.btn{transition:translate .2s cubic-bezier(.2,0,0,1),background .2s,color .2s}
+.btn:hover{translate:0 -2px}
+.arrow{transition:letter-spacing .2s}.arrow:hover{letter-spacing:.01em}
+.tile{transition:translate .32s cubic-bezier(.2,0,0,1),rotate .32s cubic-bezier(.2,0,0,1)}.tile:hover{translate:0 -4px;rotate:-1deg}
+.tile svg{animation:bob 3.2s ease-in-out infinite}.tile:nth-child(2n) svg{animation-delay:-1.6s}.tile:nth-child(3n) svg{animation-delay:-.8s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){.btn:hover,.tile:hover{translate:none;rotate:none}.hdr{transition:none}}
+@media (max-width:900px){.navlinks{display:none}}
+@media (prefers-reduced-motion:reduce){.svc{transition:none}.svc:hover{translate:none}.tile svg{animation:none}}
+
+.menubtn{display:none}
+@media (max-width:900px){.menubtn{display:flex}.hdrquote{display:none!important}}
+.mmenu{position:fixed;inset:0;z-index:70;background:var(--bg);overflow-y:auto;padding:20px clamp(16px,4vw,40px) 40px;box-sizing:border-box}
+.mmenu a.mlink{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;text-decoration:none;color:var(--fg)}
+.mmenu a.msub{display:block;padding:10px 0 10px 16px;font-size:17px;text-decoration:none;color:var(--t2)}
+.floats{position:fixed;right:20px;bottom:20px;z-index:65;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.fbtn{width:58px;height:58px;border-radius:50%;border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 30px rgba(14,16,19,.18);transition:translate .2s cubic-bezier(.2,0,0,1)}
+.fbtn:hover{translate:0 -3px}
+.wa{background:#25D366;color:#0E1013}
+.chatb{background:var(--inv);color:#F5F3EE}
+.chatp{width:min(360px,calc(100vw - 40px));max-height:min(520px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(14,16,19,.2);overflow:hidden}
+.chatlog{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:10px 14px;border-radius:14px;font-size:14px;line-height:1.5;white-space:pre-line}
+.qr{border:1px solid var(--line2);background:transparent;color:var(--fg);border-radius:999px;padding:8px 12px;font:500 13px Inter,sans-serif;cursor:pointer}
+.qr:hover{border-color:#FF5A1F}
+.urdu{font-family:'Noto Nastaliq Urdu',serif;line-height:2.1}
+.pill{display:inline-block;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--acc);color:var(--acc)}
+@media (prefers-reduced-motion:reduce){.fbtn:hover{translate:none}}
+</style>
+<link rel="stylesheet" href="../switcher.css">
+</head>
+<body>
+<div id="dc-root" style="display: contents"></div>
+<template id="dc-tpl">
+
+<div ref="{{ setRoot }}" class="theme" data-theme="{{ theme }}" style="font-family: Inter, system-ui, sans-serif; color: var(--fg); background: var(--bg); min-width: 0; overflow-x: clip">
+<div class="cur-ring" data-cursor-ring aria-hidden="true"></div><div class="cur-dot" data-cursor-dot aria-hidden="true"></div>
+<div data-progress aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 3px; background: #FF5A1F; transform-origin: 0 50%; transform: scaleX(0); z-index: 20"></div>
+<header class="hdr" data-header style="position: sticky; top: 0; z-index: 10; background: var(--hdr); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px clamp(16px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--fg)">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="16" cy="16" r="5" fill="#FF5A1F"></circle><path d="M16 2v9M16 21v9M2 16h9M21 16h9" stroke="currentColor" stroke-width="2"></path></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em">Mehwar</span>
+</a>
+<nav class="navlinks" aria-label="Main" style="display: flex; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="index.html#services" style="text-decoration: none">Services</a>
+<a href="work.html" style="text-decoration: none">Work</a>
+<a href="pricing.html" style="text-decoration: none">Pricing</a>
+<a href="about.html" style="text-decoration: none">About</a>
+<a href="blog.html" style="text-decoration: none">Blog</a>
+</nav>
+<div style="display: flex; gap: 10px; align-items: center">
+<button class="themebtn" type="button" onClick="{{ toggleTheme }}" aria-pressed="{{ isDark }}" aria-label="Dark theme" title="{{ themeLabel }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--line2); background: transparent; color: var(--fg); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><sc-if value="{{ darkOn }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></sc-if><sc-if value="{{ lightOn }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></sc-if></button>
+<a href="index.html#contact" class="btn hdrquote" style="min-height: 44px; padding: 0 20px; border-radius: 999px; background: #FF5A1F; color: #0E1013; text-decoration: none; display: flex; align-items: center; font-weight: 600; font-size: 15px">Get a quote</a>
+<button class="menubtn" type="button" onClick="{{ openMenu }}" aria-label="Open menu" aria-expanded="{{ menuExpanded }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--line2); background: transparent; color: var(--fg); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+</header>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">Menu</span>
+<button type="button" onClick="{{ closeMenu }}" aria-label="Close menu" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--line2); background: transparent; color: var(--fg); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<a class="mlink" href="index.html">Home</a>
+<p style="margin: 14px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--t3)">Services</p>
+<a class="msub" href="digitalmedia.html">Digital Media</a>
+<a class="msub" href="subtitling.html">Subtitling &amp; Captioning</a>
+<a class="msub" href="youtube.html">YouTube &amp; VOD</a>
+<a class="msub" href="social.html">Social Media Marketing</a>
+<a class="msub" href="sms.html">SMS &amp; WhatsApp Marketing</a>
+<a class="msub" href="ecommerce.html">E-Commerce Solutions</a>
+<a class="mlink" href="work.html">Work</a>
+<a class="mlink" href="pricing.html">Pricing</a>
+<a class="mlink" href="about.html">About</a>
+<a class="mlink" href="blog.html">Blog</a>
+<a class="mlink" href="index.html#contact">Contact</a>
+<a href="index.html#contact" class="btn" style="margin-top: 24px; min-height: 52px; border-radius: 999px; background: #FF5A1F; color: #0E1013; text-decoration: none; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 16px">Get a free consultation</a>
+</div>
+</sc-if>
+
+
+<section style="background: var(--inv); color: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(48px, 7vw, 96px) clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 540px; min-width: 0">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #B9BDC4"><a href="index.html" style="color: #B9BDC4">Services</a> / YouTube &amp; VOD</nav>
+<h1 style="margin: 20px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 80px); line-height: 1; letter-spacing: -0.035em"><span style="display: block; overflow: hidden"><span data-line style="display: block">YouTube channel</span></span> <span style="display: block; overflow: hidden"><span data-line style="display: block">management &amp;</span></span> <span style="display: block; overflow: hidden"><span data-line style="display: block">VOD services</span></span></h1>
+<p data-hero-fade style="margin: 24px 0 0; max-width: 580px; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.55; color: #B9BDC4">We manage, grow and distribute video channels and content libraries for creators, TV channels, media houses and brands.</p>
+<div data-hero-fade style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px">
+<a href="index.html#contact" class="btn" style="min-height: 52px; padding: 0 28px; border-radius: 999px; background: #FF5A1F; color: #0E1013; text-decoration: none; display: flex; align-items: center; font-weight: 600; font-size: 16px">Get a free channel review</a>
+<a href="index.html#contact" class="btn" style="min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1.5px solid #F5F3EE; color: #F5F3EE; text-decoration: none; display: flex; align-items: center; font-weight: 600; font-size: 16px">WhatsApp us</a>
+</div>
+</div>
+<div aria-hidden="true" data-tile style="flex: 1 1 380px; min-width: 0">
+<div class="tilt3d" style="--c: #FF0000; border: 1px solid #3A3F47; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="aspect-ratio: 16 / 9; border-radius: 8px; background: #2A1517; display: flex; align-items: center; justify-content: center">
+<div style="width: 64px; height: 44px; border-radius: 12px; background: #FF0000; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#0E1013"/></svg></div>
+</div>
+<div style="display: flex; gap: 12px; align-items: center">
+<div style="width: 40px; height: 40px; border-radius: 50%; background: #E9DCC4; flex: none"></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><div style="height: 10px; width: 80%; background: #F5F3EE; border-radius: 2px"></div><div style="height: 8px; width: 50%; background: #646A73; border-radius: 2px"></div></div>
+</div>
+<div style="display: flex; gap: 8px">
+<div style="flex: 1; aspect-ratio: 16 / 9; border-radius: 6px; background: #3A3F47"></div><div style="flex: 1; aspect-ratio: 16 / 9; border-radius: 6px; background: #3A3F47"></div><div style="flex: 1; aspect-ratio: 16 / 9; border-radius: 6px; background: #3A3F47"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="inc-h" style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 40px)">
+<p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc)">What's included</p>
+<h2 id="inc-h" data-reveal style="margin: 0; max-width: 820px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.025em">Seven YouTube services to run your channel end to end.</h2>
+<div data-stagger style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 48px">
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Channel management</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Upload schedules, titles, thumbnails, descriptions, playlists, Shorts and community posts, handled every week.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Content aggregation</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">We bring together and organize content libraries, with written permission from the rights owner for every title.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">VOD marketing</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Trailers, promos and paid campaigns that bring viewers to your shows, films and series.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Content distribution</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Publish across YouTube, Facebook, TikTok and other video platforms in the right format for each.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Monetization &amp; revenue</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Help meeting the YouTube Partner Programme requirements, ad settings and monthly revenue reporting.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">YouTube CMS services</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Multi-channel management and copyright protection for rights owners, through an authorized YouTube partner.</p></div>
+<div class="tilt3d" style="flex: 1 1 340px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 24px"><h3 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 21px">Education &amp; training</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--t2)">One-to-one coaching and group workshops for creators and in-house video teams.</p></div>
+</div>
+</section>
+
+<section aria-labelledby="pkg-h" style="background: var(--band)">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 40px)">
+<p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc)">Plans</p>
+<h2 id="pkg-h" data-reveal style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.025em">YouTube management plans for every stage.</h2>
+<div data-stagger style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 48px">
+<article class="tilt3d" style="flex: 1 1 300px; min-width: 0; background: var(--bg); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Starter</h3>
+<p style="margin: 0; font-size: 14px; color: var(--t3)">For new creators</p>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px">[YOUR PRICE]<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: var(--t3)"> / month</span></p>
+<ul style="margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4"><li>Channel setup and branding</li><li>[NUMBER] videos optimized a month</li><li>Thumbnails and SEO</li><li>Monthly report</li></ul>
+</article>
+<article class="tilt3d" style="flex: 1 1 300px; min-width: 0; background: var(--inv); color: #F5F3EE; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 4px 10px; border-radius: 999px; background: #FF5A1F; color: #0E1013">Most popular</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Growth</h3>
+<p style="margin: 0; font-size: 14px; color: #B9BDC4">For growing channels and brands</p>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px">[YOUR PRICE]<span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #B9BDC4"> / month</span></p>
+<ul style="margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4; color: #E6E7EA"><li>Everything in Starter</li><li>Full channel management</li><li>Shorts and cross-posting</li><li>Promotion campaigns</li><li>Subtitles in [LANGUAGES]</li></ul>
+</article>
+<article class="tilt3d" style="flex: 1 1 300px; min-width: 0; background: var(--bg); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Media house</h3>
+<p style="margin: 0; font-size: 14px; color: var(--t3)">For TV channels and content libraries</p>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px">Custom quote</p>
+<ul style="margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4"><li>Multiple channels</li><li>Content aggregation and distribution</li><li>CMS services via authorized partner</li><li>Dedicated account manager</li></ul>
+</article>
+</div>
+<p style="margin: 24px 0 0; max-width: 860px; font-size: 13px; line-height: 1.6; color: var(--t2)">YouTube decides monetization approval, reach and revenue. We don't guarantee views, subscribers, income or approval. We commit to the work, timeline and reporting in your agreement.</p>
+</div>
+</section>
+
+<section style="background: #FF5A1F; color: #0E1013">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: end">
+<h2 data-reveal style="flex: 1 1 520px; min-width: 0; margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.03em">Get a free review of your channel.</h2>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="index.html#contact" class="btn" style="min-height: 56px; padding: 0 32px; border-radius: 999px; background: #0E1013; color: #F5F3EE; text-decoration: none; display: flex; align-items: center; font-weight: 600; font-size: 17px">Request a review</a>
+<a href="index.html#contact" class="btn" style="min-height: 56px; padding: 0 32px; border-radius: 999px; border: 1.5px solid #0E1013; color: #0E1013; text-decoration: none; display: flex; align-items: center; font-weight: 600; font-size: 17px">← All services</a>
+</div>
+</div>
+</section>
+
+<footer style="background: var(--inv); color: #B9BDC4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 40px) 32px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
+<div style="flex: 1 1 260px; min-width: 0">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: #F5F3EE">Mehwar</p>
+<p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6">A 360° digital media agency by SKYLINK GROUP. Karachi, Pakistan.</p>
+<p style="margin: 16px 0 0; font-size: 14px; line-height: 1.7">[YOUR ADDRESS], Karachi<br>[YOUR EMAIL]<br>[YOUR NUMBER]</p>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<p style="margin: 0 0 4px; color: #F5F3EE; font-weight: 600">Services</p>
+<a href="digitalmedia.html" style="color: #B9BDC4; text-decoration: none">Digital Media</a>
+<a href="subtitling.html" style="color: #B9BDC4; text-decoration: none">Subtitling &amp; Captioning</a>
+<a href="youtube.html" style="color: #B9BDC4; text-decoration: none">YouTube &amp; VOD</a>
+<a href="social.html" style="color: #B9BDC4; text-decoration: none">Social Media</a>
+<a href="sms.html" style="color: #B9BDC4; text-decoration: none">SMS &amp; WhatsApp</a>
+<a href="ecommerce.html" style="color: #B9BDC4; text-decoration: none">E-Commerce</a>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<p style="margin: 0 0 4px; color: #F5F3EE; font-weight: 600">Company</p>
+<a href="about.html" style="color: #B9BDC4; text-decoration: none">About</a>
+<a href="work.html" style="color: #B9BDC4; text-decoration: none">Work samples</a>
+<a href="pricing.html" style="color: #B9BDC4; text-decoration: none">Pricing</a>
+<a href="blog.html" style="color: #B9BDC4; text-decoration: none">Blog</a>
+<a href="index.html#contact" style="color: #B9BDC4; text-decoration: none">Contact</a>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<p style="margin: 0 0 4px; color: #F5F3EE; font-weight: 600">Legal</p>
+<a href="legal.html#privacy" style="color: #B9BDC4; text-decoration: none">Privacy policy</a>
+<a href="legal.html#terms" style="color: #B9BDC4; text-decoration: none">Terms of service</a>
+<a href="legal.html#messaging" style="color: #B9BDC4; text-decoration: none">Messaging consent</a>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px clamp(16px, 4vw, 40px) 32px; border-top: 1px solid #3A3F47; font-size: 13px">© 2026 Mehwar, a SKYLINK GROUP company. All rights reserved.</div>
+</footer>
+<div class="floats">
+<sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
+<div class="chatp" role="dialog" aria-label="Chat assistant">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: var(--inv); color: #F5F3EE">
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 16px">Mehwar assistant</p>
+<p style="margin: 2px 0 0; font-size: 12px; color: #B9BDC4">Automated answers from this website</p></div>
+<button type="button" onClick="{{ toggleChat }}" aria-label="Close chat" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #3A3F47; background: transparent; color: #F5F3EE; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="chatlog" aria-live="polite">
+<sc-for list="{{ chatMsgs }}" as="m" hint-placeholder-count="2">
+<div class="msg" style="align-self: {{ m.align }}; background: {{ m.bg }}; color: {{ m.fg }}">{{ m.text }}</div>
+</sc-for>
+</div>
+<div style="padding: 12px 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px">
+<button class="qr" type="button" onClick="{{ askServices }}">Your services</button>
+<button class="qr" type="button" onClick="{{ askPrices }}">Prices</button>
+<button class="qr" type="button" onClick="{{ askLanguages }}">Subtitle languages</button>
+<button class="qr" type="button" onClick="{{ askHuman }}">Talk to a person</button>
+</div>
+<a href="index.html#contact" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; background: #25D366; color: #0E1013; text-decoration: none; font-weight: 600; font-size: 15px">Continue on WhatsApp</a>
+</div>
+</sc-if>
+<button class="fbtn chatb" type="button" onClick="{{ toggleChat }}" aria-expanded="{{ chatExpanded }}" aria-label="Open chat assistant"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></button>
+<a class="fbtn wa" href="index.html#contact" aria-label="Chat with us on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .9a4 4 0 0 1-2.2-2.2l.9-1-1-2z"/></svg></a>
+</div>
+</div>
+</template>
+<script src="../libs/gsap.min.js"></script>
+<script src="../libs/ScrollTrigger.min.js"></script>
+<script src="../libs/morphdom.min.js"></script>
+<script src="../libs/dc-lite.js"></script>
+<script>window.__DC_PROPS = {"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":3040}};</script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sent: false, menuOpen: false, chatOpen: false, chat: [{ who: 'bot', text: 'Hi! I am the Mehwar assistant. What can I help you with?' }], theme: Component.savedTheme() || (props.theme === 'dark' ? 'dark' : 'light') }; this.setRoot = (el) => { this.root = el; }; }
+  static savedTheme() { try { const t = window.localStorage.getItem('mehwar-theme'); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } }
+  setTheme(t) {
+    this.setState({ theme: t });
+    try { window.localStorage.setItem('mehwar-theme', t); } catch (e) {}
+    try { if (this.bc) this.bc.postMessage(t); } catch (e) {}
+  }
+  componentDidMount() {
+    this.onStorage = (e) => { if (e.key === 'mehwar-theme' && (e.newValue === 'dark' || e.newValue === 'light') && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    window.addEventListener('storage', this.onStorage);
+    try { this.bc = new BroadcastChannel('mehwar-theme'); this.bc.onmessage = (e) => { if ((e.data === 'dark' || e.data === 'light') && e.data !== this.state.theme) this.setState({ theme: e.data }); }; } catch (e) { this.bc = null; }
+    this.themePoll = setInterval(() => { const t = Component.savedTheme(); if (t && t !== this.state.theme) this.setState({ theme: t }); }, 1000);
+    if (window.gsap && window.ScrollTrigger) { this.initMotion(); }
+    else { let n = 0; this.poll = setInterval(() => { if ((window.gsap && window.ScrollTrigger) || ++n > 50) { clearInterval(this.poll); this.poll = null; this.initMotion(); } }, 100); }
+  }
+  componentWillUnmount() {
+    window.removeEventListener('storage', this.onStorage);
+    try { if (this.bc) this.bc.close(); } catch (e) {}
+    clearInterval(this.themePoll);
+    if (this.io) this.io.disconnect();
+    if (this.offs) this.offs.forEach((f) => f());
+    if (this.ctx) this.ctx.revert();
+    if (this.mq && this.onMq) this.mq.removeEventListener('change', this.onMq);
+    if (this.poll) clearInterval(this.poll);
+    this.dead = true;
+  }
+  initMotion() {
+    const g = window.gsap, ST = window.ScrollTrigger, root = this.root || document.body;
+    if (!g || !ST || this.ctx || this.dead) return;
+    if (!root.querySelector('[data-line],[data-reveal],[data-stagger]')) { if ((this.tries = (this.tries || 0) + 1) < 30) setTimeout(() => this.initMotion(), 100); return; }
+    if (!this.mq) { this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onMq = (e) => { if (e.matches && this.ctx) { this.ctx.revert(); this.ctx = null; } else if (!e.matches) { this.initMotion(); } };
+    this.mq.addEventListener('change', this.onMq); }
+    if (this.mq.matches) return;
+    g.registerPlugin(ST);
+    this.ctx = g.context(() => {
+      g.from(root.querySelectorAll('[data-line]'), { yPercent: 100, rotationX: -55, transformPerspective: 700, transformOrigin: '50% 100%', opacity: 0, duration: 1, ease: 'power4.out', stagger: 0.09, clearProps: 'transform,opacity' });
+      g.from(root.querySelectorAll('[data-cube]'), { opacity: 0, scale: 0.75, rotationY: -35, transformPerspective: 1100, duration: 1.3, delay: 0.3, ease: 'power3.out', clearProps: 'transform,opacity' });
+      g.from(root.querySelectorAll('[data-hero-fade]'), { y: 24, opacity: 0, duration: 0.8, ease: 'power3.out', stagger: 0.08, delay: 0.35, clearProps: 'transform,opacity' });
+      g.from(root.querySelectorAll('[data-tile]'), { scale: 0.9, opacity: 0, duration: 0.7, ease: 'back.out(1.6)', stagger: 0.06, delay: 0.45, clearProps: 'transform,opacity' });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting && en.target.__tw) { en.target.__tw.play(); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12 });
+      this.io = io;
+      root.querySelectorAll('[data-reveal]').forEach((el) => {
+        el.__tw = g.from(el, { y: 40, opacity: 0, duration: 0.9, ease: 'power3.out', paused: true, clearProps: 'transform,opacity' });
+        io.observe(el);
+      });
+      root.querySelectorAll('[data-stagger]').forEach((grp) => {
+        grp.__tw = g.from(grp.children, { y: 64, rotationX: -18, transformPerspective: 1000, transformOrigin: '50% 100%', opacity: 0, duration: 0.95, ease: 'power3.out', stagger: 0.09, paused: true, clearProps: 'transform,opacity' });
+        io.observe(grp);
+      });
+      const bar = root.querySelector('[data-progress]');
+      if (bar) g.fromTo(bar, { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
+      const hdr = root.querySelector('[data-header]');
+      if (hdr) ST.create({ start: 24, end: 'max', toggleClass: { targets: hdr, className: 'is-scrolled' } });
+    }, root);
+    this.offs = this.offs || [];
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const on = (el, ev, fn) => { el.addEventListener(ev, fn); this.offs.push(() => el.removeEventListener(ev, fn)); };
+      const dot = root.querySelector('[data-cursor-dot]'), ring = root.querySelector('[data-cursor-ring]');
+      if (dot && ring) {
+        const dx = g.quickTo(dot, 'x', { duration: 0.08, ease: 'power3.out' }), dy = g.quickTo(dot, 'y', { duration: 0.08, ease: 'power3.out' });
+        const rx2 = g.quickTo(ring, 'x', { duration: 0.45, ease: 'power3.out' }), ry2 = g.quickTo(ring, 'y', { duration: 0.45, ease: 'power3.out' });
+        const hoverSel = 'a, button, summary, label, .svc, .tilt3d, .face';
+        on(window, 'pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          root.classList.add('cur-on');
+          dx(e.clientX); dy(e.clientY); rx2(e.clientX); ry2(e.clientY);
+          const over = e.target.closest && e.target.closest(hoverSel);
+          if (over && !ring.classList.contains('is-hover')) { ring.classList.add('is-hover'); g.to(ring, { scale: 1.7, duration: 0.35, ease: 'power3.out' }); }
+          else if (!over && ring.classList.contains('is-hover')) { ring.classList.remove('is-hover'); g.to(ring, { scale: 1, duration: 0.35, ease: 'power3.out' }); }
+        });
+        on(window, 'pointerdown', () => g.to(ring, { scale: ring.classList.contains('is-hover') ? 1.3 : 0.75, duration: 0.15 }));
+        on(window, 'pointerup', () => g.to(ring, { scale: ring.classList.contains('is-hover') ? 1.7 : 1, duration: 0.3, ease: 'back.out(2)' }));
+        on(document, 'pointerleave', () => root.classList.remove('cur-on'));
+        this.offs.push(() => root.classList.remove('cur-on'));
+      }
+      root.querySelectorAll('.svc, .tilt3d').forEach((el) => {
+        const rx = g.quickTo(el, 'rotationX', { duration: 0.5, ease: 'power3.out' });
+        const ry = g.quickTo(el, 'rotationY', { duration: 0.5, ease: 'power3.out' });
+        on(el, 'pointermove', (e) => {
+          const r = el.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+          el.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+          g.set(el, { transformPerspective: 1000 }); ry((px - 0.5) * 8); rx((0.5 - py) * 8);
+        });
+        on(el, 'pointerleave', () => { rx(0); ry(0); });
+      });
+      const hero = root.querySelector('[data-hero]');
+      const tilt = root.querySelector('[data-tilt]');
+      const orbs = root.querySelectorAll('.orb');
+      if (hero) {
+        const tx = tilt ? g.quickTo(tilt, 'rotationY', { duration: 0.8, ease: 'power3.out' }) : null;
+        const ty = tilt ? g.quickTo(tilt, 'rotationX', { duration: 0.8, ease: 'power3.out' }) : null;
+        const ox = Array.from(orbs).map((o) => g.quickTo(o, 'x', { duration: 1.2, ease: 'power3.out' }));
+        const oy = Array.from(orbs).map((o) => g.quickTo(o, 'y', { duration: 1.2, ease: 'power3.out' }));
+        on(hero, 'pointermove', (e) => {
+          const r = hero.getBoundingClientRect(), dx = (e.clientX - r.left) / r.width - 0.5, dy = (e.clientY - r.top) / r.height - 0.5;
+          if (tx) { tx(dx * 36); ty(-dy * 24); }
+          ox.forEach((f, i) => f(dx * (40 + i * 25))); oy.forEach((f, i) => f(dy * (40 + i * 25)));
+        });
+        on(hero, 'pointerleave', () => { if (tx) { tx(0); ty(0); } });
+      }
+    }
+    setTimeout(() => {
+      ST.refresh();
+      const max = ST.maxScroll(window);
+      ST.getAll().forEach((t) => { if (t.start > max && t.animation) t.animation.progress(1); });
+      if (!('IntersectionObserver' in window)) root.querySelectorAll('[data-reveal],[data-stagger]').forEach((el) => el.__tw && el.__tw.progress(1));
+    }, 400);
+  }
+
+  pushChat(q, a) { this.setState({ chat: this.state.chat.concat([{ who: 'me', text: q }, { who: 'bot', text: a }]) }); }
+  renderVals() {
+    return {
+      setRoot: this.setRoot,
+      theme: this.state.theme,
+      isDark: this.state.theme === 'dark' ? 'true' : 'false',
+      darkOn: this.state.theme === 'dark',
+      lightOn: this.state.theme !== 'dark',
+      themeLabel: this.state.theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme',
+      toggleTheme: () => this.setTheme(this.state.theme === 'dark' ? 'light' : 'dark'),
+      menuOpen: this.state.menuOpen,
+      menuExpanded: this.state.menuOpen ? 'true' : 'false',
+      openMenu: () => this.setState({ menuOpen: true }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      chatOpen: this.state.chatOpen,
+      chatExpanded: this.state.chatOpen ? 'true' : 'false',
+      toggleChat: () => this.setState({ chatOpen: !this.state.chatOpen }),
+      chatMsgs: this.state.chat.map((m) => ({ text: m.text, align: m.who === 'me' ? 'flex-end' : 'flex-start', bg: m.who === 'me' ? '#FF5A1F' : 'var(--band)', fg: m.who === 'me' ? '#0E1013' : 'var(--fg)' })),
+      askServices: () => this.pushChat('What services do you offer?', 'We offer six services:\n• Digital Media\n• Subtitling & Captioning\n• YouTube & VOD\n• Social Media Marketing\n• SMS & WhatsApp Marketing\n• E-Commerce Solutions\nOpen the menu to see each one in detail.'),
+      askPrices: () => this.pushChat('How much do you charge?', 'It depends on what you need. Try the price estimator on our Pricing page, or ask for a free quote and we will reply within one working day.'),
+      askLanguages: () => this.pushChat('Which languages do you subtitle?', 'English and Urdu, plus [YOUR LANGUAGES]. A person checks every file before delivery.'),
+      askHuman: () => this.pushChat('I want to talk to a person.', 'Of course. Tap "Continue on WhatsApp" below. Our team replies Monday to Saturday, 10:00 to 19:00 Pakistan time.'),
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+
+DCLite.mount(Component);
+</script>
+<script src="../switcher.js" data-version="v1" data-page="youtube.html"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehwar website: V1 vs V2</title>
+<meta name="claude:search" content="A review hub for the Mehwar digital media agency website that runs two design versions side by side: the classic version 1 and the soft version 2. Visitors open either design, switch between them on any page, or compare both in a split view before choosing the final design.">
+<meta name="description" content="Review both designs of the Mehwar website: V1 Classic and V2 Soft. Open either one, switch on any page, or compare them side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FAF8F5,#121418);--card:light-dark(#FFFFFF,#1A1D22);--ink:light-dark(#1F2328,#EDEBE6);--t2:light-dark(#4A5058,#C3C6CC);--line:light-dark(#ECE6DE,#2A2E35);--brand:#F2804F;--soft:light-dark(#FDEEE5,#2B211C);--acc:light-dark(#B04B1C,#F5A07A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:28px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font:700 21px 'Space Grotesk',sans-serif}
+.hero{padding:40px 0 28px;display:grid;gap:20px}
+.hero h1{font-size:clamp(34px,5vw,56px);max-width:860px}
+.hero p{margin:0;max-width:640px;font-size:18px;color:var(--t2)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:translate .35s,box-shadow .35s,border-color .3s}
+.btn:hover{translate:0 -2px;box-shadow:0 14px 28px -16px rgba(80,55,30,.35);border-color:var(--ink)}
+.btn.p{background:var(--brand);border-color:var(--brand);color:#1F2328}
+.btn:focus-visible{outline:2.5px solid var(--acc);outline-offset:3px}
+</style>
+<header class="w"><div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="5" fill="#F2804F"/><path d="M16 2v9M16 21v9M2 16h9M21 16h9" stroke="currentColor" stroke-width="2"/></svg>Mehwar</div></header>
+<section class="w hero">
+<h1>Two designs, one website. Pick the one to launch.</h1>
+<p>Both versions have the same 13 pages and content. Open either one, switch with the bar at the bottom of every page, or view them side by side.</p>
+<div class="acts"><a class="btn p" href="compare.html#index">Compare side by side →</a><a class="btn" href="v1/index.html">Open V1 Classic</a><a class="btn" href="v2/index.html">Open V2 Soft</a></div>
+</section>
+
+<style>
+.vers{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));padding:12px 0 40px}
+.ver{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:translate .45s,box-shadow .45s}
+.ver:hover{translate:0 -4px;box-shadow:0 30px 50px -30px rgba(80,55,30,.35)}
+.shot{position:relative;height:340px;overflow:hidden;background:var(--soft);border-bottom:1px solid var(--line)}
+.shot iframe{position:absolute;top:0;left:0;width:1440px;height:1060px;border:0;transform:scale(var(--s,.4));transform-origin:0 0;pointer-events:none}
+.ver .b{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ver h2{font-size:28px}
+.tag{align-self:flex-start;padding:5px 12px;border-radius:999px;background:var(--soft);color:var(--acc);font-size:13px;font-weight:600}
+.ver ul{margin:0;padding-left:18px;color:var(--t2);line-height:1.8}
+.ver .acts{margin-top:auto}
+</style>
+<section class="w vers" aria-label="The two versions">
+<article class="ver">
+<div class="shot"><iframe src="v1/index.html?embed=1" title="V1 Classic home page preview" tabindex="-1" loading="lazy"></iframe></div>
+<div class="b"><span class="tag">Version 1</span><h2>V1 Classic</h2>
+<ul><li>Bold orange and dark sections</li><li>3D spinning cube in the hero</li><li>Cards tilt in 3D on hover</li><li>Detailed service lists on the home page</li></ul>
+<div class="acts"><a class="btn" href="v1/index.html">Open V1 Classic →</a></div></div>
+</article>
+<article class="ver">
+<div class="shot"><iframe src="v2/index.html?embed=1" title="V2 Soft home page preview" tabindex="-1" loading="lazy"></iframe></div>
+<div class="b"><span class="tag">Version 2</span><h2>V2 Soft</h2>
+<ul><li>Soft ivory and pastel colours</li><li>Sliding stack of service cards in the hero</li><li>Smooth lift on hover, sliding strips and a drag carousel</li><li>Shorter, easier service cards</li></ul>
+<div class="acts"><a class="btn p" href="v2/index.html">Open V2 Soft →</a></div></div>
+</article>
+</section>
+
+<style>
+.pages{padding:8px 0 64px}
+.pages h2{font-size:24px;margin-bottom:16px}
+.rows{display:grid;gap:8px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.row b{flex:1 1 180px;font-weight:600}
+.row a{font-size:15px;font-weight:600;color:var(--acc);text-decoration:none;padding:6px 4px}
+.row a:hover{text-decoration:underline}
+footer{padding:24px 0 40px;color:var(--t2);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<section class="w pages" aria-labelledby="ph"><h2 id="ph">Every page in both versions</h2><div class="rows" id="rows"></div></section>
+<footer class="w">Mehwar, a SKYLINK GROUP company. Forms, chat and the price estimator are design prototypes and send nothing.</footer>
+<script>
+{
+const pages=[['Home','index'],['YouTube & VOD','youtube'],['Subtitling','subtitling'],['E-Commerce','ecommerce'],['SMS & WhatsApp','sms'],['Social Media','social'],['Digital Media','digitalmedia'],['Work samples','work'],['Pricing estimator','pricing'],['About','about'],['Blog','blog'],['Blog article','article'],['Legal (draft)','legal']];
+document.getElementById('rows').innerHTML=pages.map(([n,f])=>`<div class="row"><b>${n}</b><a href="v1/${f}.html">V1</a><a href="v2/${f}.html">V2</a><a href="compare.html#${f}">Side by side</a></div>`).join('');
+const fit=()=>document.querySelectorAll('.shot').forEach(s=>s.style.setProperty('--s',s.clientWidth/1440));
+const ro=new ResizeObserver(fit);document.querySelectorAll('.shot').forEach(s=>ro.observe(s));fit();
+}
+</script>
+</body>
+</html>

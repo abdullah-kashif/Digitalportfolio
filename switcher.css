@@ -1,0 +1,12 @@
+/* Version switcher shown on every page, so v1 and v2 can be compared quickly */
+.vsw{position:fixed;left:16px;bottom:16px;z-index:2147483600;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;
+  background:rgba(24,26,31,.92);color:#F4F2EE;font:600 13px/1 Inter,system-ui,sans-serif;box-shadow:0 14px 34px -12px rgba(0,0,0,.45);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:auto}
+.vsw *{cursor:pointer!important}
+.vsw span.l{padding:0 8px 0 10px;color:#B7BBC2;font-weight:500;cursor:auto!important}
+.vsw a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;color:#F4F2EE;text-decoration:none;transition:background-color .25s,color .25s}
+.vsw a:hover{background:rgba(255,255,255,.1)}
+.vsw a[aria-current]{background:#F2804F;color:#1F2328}
+.vsw a:focus-visible{outline:2px solid #F2804F;outline-offset:2px}
+.vsw i{width:1px;height:20px;background:rgba(255,255,255,.18);margin:0 2px}
+@media (max-width:640px){.vsw{left:8px;bottom:8px;font-size:12px}.vsw span.l,.vsw .hide-s{display:none}.vsw a{padding:0 11px}}

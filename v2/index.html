@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Media Agency in Karachi | YouTube &amp; SMS | Mehwar</title>
+<meta name="claude:search" content="Mehwar digital media agency website, soft design (version 2). A multi-page agency site for a Karachi company offering video, subtitling, YouTube, social media, SMS and e-commerce services, with a switch to compare two design versions.">
+<meta name="description" content="Mehwar is a 360° digital media agency in Karachi for digital marketing, YouTube channel management, subtitling, social media, SMS and e-commerce services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Noto+Nastaliq+Urdu:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+.theme{--bg:#FAF8F5;--surface:#FFFFFF;--band:#F4F1EC;--fg:#1F2328;--t2:#4A5058;--t3:#666B74;--line:#ECE6DE;--line2:#DCD4C9;
+--acc:#B04B1C;--brand:#F2804F;--brand-ink:#1F2328;--brand-soft:#FDEEE5;--sh:rgba(80,55,30,.06);--sh2:rgba(80,55,30,.16);--hdr:rgba(255,255,255,.72);--blob:.55;
+color-scheme:light;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;interpolate-size:allow-keywords;
+transition:background-color .45s ease,color .45s ease;-webkit-font-smoothing:antialiased}
+.theme[data-theme="dark"]{--bg:#121418;--surface:#1A1D22;--band:#16191D;--fg:#EDEBE6;--t2:#C3C6CC;--t3:#9A9FA7;--line:#262A31;--line2:#363B43;
+--acc:#F5A07A;--brand:#F08A5D;--brand-ink:#16181C;--brand-soft:#2B211C;--sh:rgba(0,0,0,.25);--sh2:rgba(0,0,0,.5);--hdr:rgba(26,29,34,.72);--blob:.22;color-scheme:dark}
+.theme *,.theme *::before,.theme *::after{box-sizing:border-box}
+.theme a{color:inherit}
+.theme :focus-visible{outline:2.5px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+.sec{padding-top:clamp(72px,9vw,120px);padding-bottom:clamp(72px,9vw,120px)}
+.band{background:var(--band)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 14px;border-radius:999px;background:var(--brand-soft);color:var(--acc);font:600 13px/1.2 Inter,sans-serif;letter-spacing:.02em}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.h1{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(40px,5.4vw,72px);line-height:1.04;letter-spacing:-.035em;color:var(--fg)}
+.h2{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,48px);line-height:1.1;letter-spacing:-.025em;max-width:820px;color:var(--fg)}
+.h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;line-height:1.25;letter-spacing:-.01em;color:var(--fg)}
+.lead{margin:0;font-size:clamp(17px,1.5vw,19px);line-height:1.65;color:var(--t2);max-width:640px}
+.txt{margin:0;font-size:15.5px;line-height:1.65;color:var(--t2)}
+.small{font-size:14px;color:var(--t3);line-height:1.6}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}.w>span{display:inline-block}
+.secHead{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between;margin-bottom:44px}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;
+font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;
+transition:translate .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s,background-color .3s,border-color .3s,color .3s}
+.btn-p{background:var(--brand);color:var(--brand-ink);box-shadow:0 8px 22px -10px var(--brand)}
+.btn-p:hover{translate:0 -3px;box-shadow:0 18px 34px -14px var(--brand)}
+.btn-g{background:var(--surface);color:var(--fg);border-color:var(--line2)}
+.btn-g:hover{translate:0 -3px;border-color:var(--fg);box-shadow:0 14px 28px -18px var(--sh2)}
+.btn .ar{display:inline-block;transition:translate .4s cubic-bezier(.2,.8,.2,1)}.btn:hover .ar{translate:4px 0}
+.ibtn{width:44px;height:44px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);color:var(--fg);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:background-color .3s,color .3s,border-color .3s,translate .3s}
+.ibtn:hover{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+/* cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.grid4{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;min-width:0;
+box-shadow:0 1px 2px var(--sh);transition:translate .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .5s,background-color .45s}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .45s;
+background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--ink,var(--brand)) 9%,transparent),transparent 70%)}
+.card:hover{translate:0 -6px;box-shadow:0 30px 50px -28px var(--sh2);border-color:color-mix(in srgb,var(--ink,var(--brand)) 30%,var(--line))}
+.card:hover::before{opacity:1}.card>*{position:relative}
+.ic{width:52px;height:52px;border-radius:16px;background:var(--tint,var(--brand-soft));color:var(--ink,var(--acc));display:flex;align-items:center;justify-content:center;flex:none;
+transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .ic{transform:scale(1.08) rotate(-6deg)}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;color:var(--ink,var(--acc));text-decoration:none}
+.more .ar{transition:translate .4s cubic-bezier(.2,.8,.2,1)}.card:hover .more .ar,.more:hover .ar{translate:5px 0}
+.stretch::after{content:"";position:absolute;inset:0;border-radius:22px;z-index:1}
+.ticks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5;color:var(--t2)}
+.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--tint,var(--brand-soft)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat}
+.pill{display:inline-flex;align-items:center;align-self:flex-start;gap:6px;padding:5px 12px;border-radius:999px;background:var(--brand-soft);color:var(--acc);font:600 12px Inter,sans-serif;letter-spacing:.02em;vertical-align:middle}
+.tag{display:inline-flex;padding:8px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:15px;font-weight:500;color:var(--fg);white-space:nowrap;transition:border-color .3s,background-color .3s}
+.tag:hover{border-color:var(--brand);background:var(--brand-soft)}
+/* hero */
+.hero{position:relative;overflow:clip}
+.blobs{position:absolute;inset:-120px -160px;pointer-events:none;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:var(--blob);animation:drift 20s ease-in-out infinite alternate}
+.blob.b2{animation-duration:26s;animation-delay:-8s}.blob.b3{animation-duration:30s;animation-delay:-14s}
+@keyframes drift{0%{translate:0 0}50%{translate:40px -30px}100%{translate:-30px 30px}}
+.crumb{font-size:14px;color:var(--t3)}.crumb a{color:var(--t3);text-decoration:none}.crumb a:hover{color:var(--fg);text-decoration:underline}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;color:var(--t3)}
+.trust span{display:inline-flex;gap:8px;align-items:center}.trust span::before{content:"";width:7px;height:7px;border-radius:50%;background:#3DAE76}
+/* stack */
+.stack{position:relative;height:440px}
+.sc{position:absolute;left:0;right:0;top:40px;margin:0 auto;width:min(400px,100%);height:330px;border-radius:26px;padding:30px;background:var(--surface);border:1px solid var(--line);
+box-shadow:0 30px 60px -30px var(--sh2);display:flex;flex-direction:column;gap:14px;overflow:hidden;will-change:transform}
+.sc::after{content:"";position:absolute;inset:0 0 auto 0;height:130px;background:linear-gradient(180deg,var(--tint),transparent);z-index:0}.sc>*{position:relative;z-index:1}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:8px}.dots i{width:7px;height:7px;border-radius:99px;background:var(--line2);transition:width .4s,background-color .4s}.dots i.on{width:22px;background:var(--brand)}
+/* marquee */
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq{display:flex;gap:12px;width:max-content;animation:mq 45s linear infinite}.mq.rev{animation-direction:reverse;animation-duration:55s}
+.marquee:hover .mq{animation-play-state:paused}@keyframes mq{to{transform:translateX(calc(-50% - 6px))}}
+/* carousel */
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:10px 4px 30px;margin:-10px -4px 0;cursor:grab}
+.car::-webkit-scrollbar{display:none}.car.dragging{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing}.car.dragging *{pointer-events:none}
+.car>*{scroll-snap-align:start;flex:0 0 min(390px,86%)}
+.carbar{flex:1;height:4px;border-radius:4px;background:var(--line);overflow:hidden;max-width:360px}.carbar>i{display:block;height:100%;width:30%;border-radius:4px;background:var(--brand);transition:width .25s,transform .25s}
+/* steps */
+.stepsw{position:relative}.steps{position:relative;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:0;padding:0;list-style:none}
+.stepsw .line{position:absolute;left:24px;right:24px;top:23px;height:2px;background:var(--line2);border-radius:2px;overflow:hidden}
+.stepsw .line>i{display:block;height:100%;background:var(--ink,var(--brand));transform-origin:0 50%}
+.steps li{position:relative}
+.num{width:48px;height:48px;border-radius:50%;background:var(--surface);border:2px solid var(--ink,var(--brand));color:var(--ink,var(--acc));display:flex;align-items:center;justify-content:center;font:600 16px 'Space Grotesk',sans-serif;margin-bottom:18px;transition:background-color .35s,color .35s}
+.steps li:hover .num{background:var(--ink,var(--brand));color:var(--surface)}
+@media (max-width:900px){.stepsw .line{display:none}}
+/* faq */
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:0 24px;margin-bottom:12px;transition:border-color .35s,box-shadow .35s}
+.faq details:hover{border-color:var(--line2)}.faq details[open]{box-shadow:0 18px 40px -28px var(--sh2);border-color:var(--line2)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;cursor:pointer;font:600 18px/1.35 'Space Grotesk',sans-serif;color:var(--fg)}
+.faq summary::-webkit-details-marker{display:none}
+.pm{position:relative;flex:none;width:34px;height:34px;border-radius:50%;background:var(--band);transition:background-color .35s,rotate .45s cubic-bezier(.2,.8,.2,1)}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;border-radius:2px;background:var(--fg);translate:-50% -50%}
+.pm::after{rotate:90deg;transition:rotate .45s cubic-bezier(.2,.8,.2,1)}
+.faq details[open] .pm{background:var(--brand-soft);rotate:180deg}.faq details[open] .pm::after{rotate:0deg}
+.faq details::details-content{block-size:0;overflow:clip;transition:block-size .45s cubic-bezier(.2,.8,.2,1),content-visibility .45s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq details p{margin:0;padding:0 0 22px;font-size:15.5px;line-height:1.65;color:var(--t2);max-width:720px}
+/* cta */
+.ctab{position:relative;overflow:hidden;border-radius:32px;background:var(--brand-soft);padding:clamp(40px,6vw,76px);display:flex;flex-wrap:wrap;gap:28px;align-items:end;justify-content:space-between}
+.ctab .blob{filter:blur(60px)}
+/* header */
+.hdr{position:sticky;top:0;z-index:40;padding:14px 0}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 8px 8px 20px;border-radius:999px;background:var(--hdr);
+-webkit-backdrop-filter:saturate(160%) blur(16px);backdrop-filter:saturate(160%) blur(16px);border:1px solid var(--line);transition:box-shadow .4s,background-color .45s}
+.hdr.is-scrolled .bar{box-shadow:0 14px 34px -18px var(--sh2)}
+.navl{display:flex;gap:4px;font-size:15px;font-weight:500}
+.navl a{padding:9px 15px;border-radius:999px;text-decoration:none;color:var(--t2);transition:background-color .3s,color .3s}
+.navl a:hover{background:var(--band);color:var(--fg)}.navl a[aria-current]{background:var(--brand-soft);color:var(--acc)}
+.menubtn{display:none}
+@media (max-width:960px){.navl{display:none}.menubtn{display:inline-flex}.hdrquote{display:none!important}}
+.mmenu{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;padding:20px clamp(16px,4vw,40px) 40px;animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+.mmenu a.ml{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line);font:600 24px 'Space Grotesk',sans-serif;text-decoration:none;color:var(--fg)}
+.mmenu a.ms{display:flex;gap:12px;align-items:center;padding:10px 4px;font-size:17px;text-decoration:none;color:var(--t2)}
+.mmenu a.ms i{width:10px;height:10px;border-radius:50%;background:var(--ink)}
+@keyframes pop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+/* footer */
+.ftr{background:var(--band);color:var(--t2);border-top:1px solid var(--line)}
+.ftr a{color:var(--t2);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s,color .3s}
+.ftr a:hover{color:var(--fg);background-size:100% 1px}
+/* floats */
+.floats{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.fbtn{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 14px 30px -12px var(--sh2);transition:translate .35s cubic-bezier(.2,.8,.2,1)}
+.fbtn:hover{translate:0 -3px}.wa{background:#2FBF6B;border-color:#2FBF6B;color:#FFFFFF}.chatb{background:var(--surface);color:var(--fg)}
+.chatp{width:min(360px,calc(100vw - 40px));max-height:min(520px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 60px -24px var(--sh2);overflow:hidden;animation:pop .3s cubic-bezier(.2,.8,.2,1);transform-origin:100% 100%}
+.chatlog{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.5;white-space:pre-line;animation:pop .3s ease}
+.qr{border:1px solid var(--line2);background:transparent;color:var(--fg);border-radius:999px;padding:8px 12px;font:500 13px Inter,sans-serif;cursor:pointer;transition:border-color .3s,background-color .3s}
+.qr:hover{border-color:var(--brand);background:var(--brand-soft)}
+/* cursor */
+.cur-on,.cur-on *{cursor:none!important}.cur-on input,.cur-on textarea,.cur-on select{cursor:text!important}
+.cur-dot,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:2147483000;border-radius:50%;opacity:0;transition:opacity .25s}
+.cur-on .cur-dot,.cur-on .cur-ring{opacity:1}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--acc)}
+.cur-ring{width:40px;height:40px;margin:-20px 0 0 -20px;border:1.5px solid color-mix(in srgb,var(--acc) 50%,transparent);transition:opacity .25s,background-color .3s,border-color .3s}
+.cur-ring.is-hover{background:color-mix(in srgb,var(--brand) 14%,transparent);border-color:color-mix(in srgb,var(--acc) 30%,transparent)}
+/* forms */
+.fld{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600;color:var(--fg)}
+.inp{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid var(--line2);background:var(--bg);color:var(--fg);font:400 16px Inter,sans-serif;transition:border-color .3s,box-shadow .3s}
+.inp:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 18%,transparent)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--t2);line-height:1.5}
+.chk input{width:18px;height:18px;margin-top:2px;accent-color:var(--brand);flex:none}
+.urdu{font-family:'Noto Nastaliq Urdu',serif;line-height:2.1}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--brand);transform-origin:0 50%;transform:scaleX(0);z-index:90}
+@media (prefers-reduced-motion:reduce){.blob,.mq{animation:none}.card:hover,.btn:hover,.fbtn:hover{translate:none}.faq details::details-content{transition:none}}
+
+.s-dm{--ink:#5B4BC4;--tint:#EFECFB}.s-sub{--ink:#2F67B8;--tint:#E8F0FB}.s-yt{--ink:#C03E3E;--tint:#FCEBEB}
+.s-soc{--ink:#AE4479;--tint:#FBEAF2}.s-sms{--ink:#2A7F55;--tint:#E4F3EA}.s-ecom{--ink:#9A5B0E;--tint:#FCF0DE}.s-br{--ink:var(--acc);--tint:var(--brand-soft)}
+.theme[data-theme="dark"] .s-dm{--ink:#B9AFF7;--tint:#25223A}.theme[data-theme="dark"] .s-sub{--ink:#93BBF2;--tint:#1C2636}
+.theme[data-theme="dark"] .s-yt{--ink:#F29A9A;--tint:#341E20}.theme[data-theme="dark"] .s-soc{--ink:#EFA2C9;--tint:#33202B}
+.theme[data-theme="dark"] .s-sms{--ink:#86D6AB;--tint:#1A2C23}.theme[data-theme="dark"] .s-ecom{--ink:#F2C27D;--tint:#33281A}
+</style>
+<link rel="stylesheet" href="../switcher.css">
+</head>
+<body>
+<div id="dc-root" style="display: contents"></div>
+<template id="dc-tpl">
+
+<div ref="{{ setRoot }}" class="theme" data-theme="{{ theme }}" style="min-width: 0; overflow-x: clip">
+<div class="cur-ring" aria-hidden="true"></div><div class="cur-dot" aria-hidden="true" style="background-color: #f08a5d"></div><div class="prog" aria-hidden="true"></div>
+<header class="hdr" data-header=""><div class="wrap"><div class="bar">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--fg)"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="16" cy="16" r="5" fill="var(--brand)"></circle><path d="M16 2v9M16 21v9M2 16h9M21 16h9" stroke="currentColor" stroke-width="2"></path></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 21px; letter-spacing: -0.02em">Mehwar</span></a>
+<nav class="navl" aria-label="Main"><a href="index.html#services">Services</a><a href="work.html">Work</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="blog.html">Blog</a></nav>
+<div style="display: flex; gap: 8px; align-items: center">
+<button class="ibtn" type="button" onClick="{{ toggleTheme }}" aria-pressed="{{ isDark }}" aria-label="Dark theme" title="{{ themeLabel }}"><sc-if value="{{ darkOn }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path></svg></sc-if><sc-if value="{{ lightOn }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"></path></svg></sc-if></button>
+<a href="index.html#contact" class="btn btn-p hdrquote" data-mag="" style="min-height: 44px; padding: 0 20px; font-size: 15px">Get a quote <span class="ar" aria-hidden="true">→</span></a>
+<button class="ibtn menubtn" type="button" onClick="{{ openMenu }}" aria-label="Open menu" aria-expanded="{{ menuExpanded }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></button>
+</div></div></div></header>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div class="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">Menu</span>
+<button class="ibtn" type="button" onClick="{{ closeMenu }}" aria-label="Close menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<a class="ml" href="index.html">Home <span class="ar" aria-hidden="true">→</span></a>
+<p style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--t3)">Services</p>
+<a class="ms s-dm" href="digitalmedia.html"><i aria-hidden="true"></i>Digital Media</a>
+<a class="ms s-sub" href="subtitling.html"><i aria-hidden="true"></i>Subtitling &amp; Captioning</a>
+<a class="ms s-yt" href="youtube.html"><i aria-hidden="true"></i>YouTube &amp; VOD</a>
+<a class="ms s-soc" href="social.html"><i aria-hidden="true"></i>Social Media Marketing</a>
+<a class="ms s-sms" href="sms.html"><i aria-hidden="true"></i>SMS &amp; WhatsApp Marketing</a>
+<a class="ms s-ecom" href="ecommerce.html"><i aria-hidden="true"></i>E-Commerce Solutions</a>
+<a class="ml" href="work.html">Work <span class="ar" aria-hidden="true">→</span></a><a class="ml" href="pricing.html">Pricing <span class="ar" aria-hidden="true">→</span></a><a class="ml" href="about.html">About <span class="ar" aria-hidden="true">→</span></a><a class="ml" href="blog.html">Blog <span class="ar" aria-hidden="true">→</span></a><a class="ml" href="index.html#contact">Contact <span class="ar" aria-hidden="true">→</span></a>
+<a href="index.html#contact" class="btn btn-p" style="margin-top: 24px; width: 100%">Get a free consultation</a>
+</div></sc-if>
+<main>
+<section id="top" class="hero" data-hero="">
+<div class="blobs" aria-hidden="true"><div class="blob b1" style="width: 520px; height: 520px; right: 4%; top: 6%; background: #FBD3BE"></div><div class="blob b2" style="width: 440px; height: 440px; left: 2%; top: 30%; background: #E2DCF8"></div><div class="blob b3" style="width: 380px; height: 380px; right: 30%; bottom: -4%; background: #D3ECEA"></div></div>
+<div class="wrap" style="position: relative; z-index: 1; padding-top: clamp(36px, 5vw, 64px); padding-bottom: clamp(48px, 6vw, 80px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 560px; min-width: 0">
+<p class="eyebrow" data-hf="">360° digital media agency · Karachi, Pakistan</p>
+<h1 class="h1"><span class="w"><span>Karachi’s</span></span> <span class="w"><span>360°</span></span> <span class="w"><span>digital</span></span> <span class="w"><span>media</span></span> <span class="w"><span>agency</span></span> <span class="w"><span>for</span></span> <span class="w"><span>brands,</span></span> <span class="w"><span>creators</span></span> <span class="w"><span>&amp;</span></span> <span class="w"><span>sellers.</span></span></h1>
+<p class="lead" data-hf="" style="margin-top: 24px">Video, YouTube, subtitles, social media, SMS marketing and online selling, all handled by one friendly team.</p>
+<div data-hf="" style="margin-top: 34px; display: flex; gap: 12px; flex-wrap: wrap"><a href="#contact" class="btn btn-p" data-mag="">Get a free consultation <span class="ar" aria-hidden="true">→</span></a><a href="#services" class="btn btn-g" data-mag="">Explore services <span class="ar" aria-hidden="true">→</span></a></div>
+<div class="trust" data-hf=""><span>Free consultation</span><span>Reply within one working day</span><span>English &amp; Urdu</span></div>
+</div>
+<div data-hf="" style="flex: 1 1 400px; min-width: 0; max-width: 460px" aria-label="Our six services" role="group">
+<div class="stack" data-stack=""><div class="sc s-dm">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path><path d="M10 8.5l4 1.5-4 1.5z"></path></svg></span><span class="small" style="font-weight: 600">01 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">Digital Media</p>
+<p class="txt">Video, motion graphics and podcasts that people watch.</p>
+<a href="digitalmedia.html" class="more" style="margin-top: auto" tabindex="-1">Explore Digital Media <span class="ar" aria-hidden="true">→</span></a>
+</div><div class="sc s-sub">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M7 13h4M13 13h4M7 16h7"></path></svg></span><span class="small" style="font-weight: 600">02 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">Subtitling &amp; Captioning</p>
+<p class="txt">English and Urdu subtitles, checked by real people.</p>
+<a href="subtitling.html" class="more" style="margin-top: auto" tabindex="-1">Explore Subtitling <span class="ar" aria-hidden="true">→</span></a>
+</div><div class="sc s-yt">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10.5 9.5l4.5 2.5-4.5 2.5z"></path></svg></span><span class="small" style="font-weight: 600">03 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">YouTube &amp; VOD</p>
+<p class="txt">Channel management, growth and content distribution.</p>
+<a href="youtube.html" class="more" style="margin-top: auto" tabindex="-1">Explore YouTube &amp; VOD <span class="ar" aria-hidden="true">→</span></a>
+</div><div class="sc s-soc">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="6" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"></path></svg></span><span class="small" style="font-weight: 600">04 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">Social Media Marketing</p>
+<p class="txt">Content, community and ads on every platform.</p>
+<a href="social.html" class="more" style="margin-top: auto" tabindex="-1">Explore Social Media <span class="ar" aria-hidden="true">→</span></a>
+</div><div class="sc s-sms">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9.5h8M8 12.5h5"></path></svg></span><span class="small" style="font-weight: 600">05 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">SMS &amp; WhatsApp Marketing</p>
+<p class="txt">Consent-based messages customers want to read.</p>
+<a href="sms.html" class="more" style="margin-top: auto" tabindex="-1">Explore SMS &amp; WhatsApp <span class="ar" aria-hidden="true">→</span></a>
+</div><div class="sc s-ecom">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="ic" style="background: var(--surface)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.5l2 11h10.5l2-8H7"></path><circle cx="9.5" cy="19" r="1.4"></circle><circle cx="17" cy="19" r="1.4"></circle></svg></span><span class="small" style="font-weight: 600">06 / 06</span></div>
+<p style="margin: 12px 0 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: var(--fg)">E-Commerce Solutions</p>
+<p class="txt">Amazon, Daraz and Shopify setup, listings and ads.</p>
+<a href="ecommerce.html" class="more" style="margin-top: auto" tabindex="-1">Explore E-Commerce <span class="ar" aria-hidden="true">→</span></a>
+</div></div>
+<div class="dots" data-stack-dots="" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+</div></section>
+<section aria-label="Platforms and clients" style="padding: 8px 0 24px">
+<p class="small" style="text-align: center; margin: 0 0 18px; font-weight: 600">Platforms we work on, and the people we work for</p>
+<div class="marquee"><div class="mq"><span class="tag">YouTube</span><span class="tag">Amazon</span><span class="tag">Daraz</span><span class="tag">Shopify</span><span class="tag">Instagram</span><span class="tag">TikTok</span><span class="tag">Facebook</span><span class="tag">WhatsApp Business</span><span class="tag">LinkedIn</span><span class="tag">OTT platforms</span><span class="tag">YouTube</span><span class="tag">Amazon</span><span class="tag">Daraz</span><span class="tag">Shopify</span><span class="tag">Instagram</span><span class="tag">TikTok</span><span class="tag">Facebook</span><span class="tag">WhatsApp Business</span><span class="tag">LinkedIn</span><span class="tag">OTT platforms</span></div></div><div class="marquee" style="margin-top: 12px"><div class="mq rev"><span class="tag">YouTubers &amp; creators</span><span class="tag">TV channels</span><span class="tag">Media houses</span><span class="tag">Filmmakers</span><span class="tag">Brands &amp; SMEs</span><span class="tag">Online sellers</span><span class="tag">Exporters</span><span class="tag">Podcasters</span><span class="tag">YouTubers &amp; creators</span><span class="tag">TV channels</span><span class="tag">Media houses</span><span class="tag">Filmmakers</span><span class="tag">Brands &amp; SMEs</span><span class="tag">Online sellers</span><span class="tag">Exporters</span><span class="tag">Podcasters</span></div></div>
+</section>
+<section id="services" aria-labelledby="svc-h" class="wrap sec" style="padding-top: clamp(56px, 7vw, 96px)">
+<div class="secHead"><div><p class="eyebrow">Our services</p><h2 id="svc-h" class="h2" data-words=""><span class="w"><span>Digital</span></span> <span class="w"><span>marketing,</span></span> <span class="w"><span>YouTube,</span></span> <span class="w"><span>subtitling,</span></span> <span class="w"><span>SMS</span></span> <span class="w"><span>and</span></span> <span class="w"><span>e-commerce</span></span> <span class="w"><span>services.</span></span></h2></div>
+<p class="txt" data-r="" style="max-width: 360px">Pick one service or combine several. Everything runs from one plan and one point of contact.</p></div>
+<div class="grid" data-st=""><a href="digitalmedia.html" class="card s-dm" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path><path d="M10 8.5l4 1.5-4 1.5z"></path></svg></span><span class="small" style="font-weight: 600">01</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">Digital Media</h3><p class="txt">Video, motion graphics and podcasts that people watch.</p>
+<ul class="ticks"><li>Video production &amp; editing</li><li>Motion graphics</li><li>Media planning &amp; buying</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a><a href="subtitling.html" class="card s-sub" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M7 13h4M13 13h4M7 16h7"></path></svg></span><span class="small" style="font-weight: 600">02</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">Subtitling &amp; Captioning</h3><p class="txt">English and Urdu subtitles, checked by real people.</p>
+<ul class="ticks"><li>SRT, VTT &amp; broadcast files</li><li>Closed captions (SDH)</li><li>Human quality check</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a><a href="youtube.html" class="card s-yt" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10.5 9.5l4.5 2.5-4.5 2.5z"></path></svg></span><span class="small" style="font-weight: 600">03</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">YouTube &amp; VOD</h3><p class="txt">Channel management, growth and content distribution.</p>
+<ul class="ticks"><li>Channel growth &amp; SEO</li><li>Monetization support</li><li>CMS via authorized partner</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a><a href="social.html" class="card s-soc" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="6" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"></path></svg></span><span class="small" style="font-weight: 600">04</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">Social Media Marketing</h3><p class="txt">Content, community and ads on every platform.</p>
+<ul class="ticks"><li>Content calendar</li><li>Community management</li><li>Paid social ads</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a><a href="sms.html" class="card s-sms" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9.5h8M8 12.5h5"></path></svg></span><span class="small" style="font-weight: 600">05</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">SMS &amp; WhatsApp Marketing</h3><p class="txt">Consent-based messages customers want to read.</p>
+<ul class="ticks"><li>Bulk SMS &amp; sender ID</li><li>WhatsApp Business API</li><li>Opt-in list building</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a><a href="ecommerce.html" class="card s-ecom" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.5l2 11h10.5l2-8H7"></path><circle cx="9.5" cy="19" r="1.4"></circle><circle cx="17" cy="19" r="1.4"></circle></svg></span><span class="small" style="font-weight: 600">06</span></div>
+<h3 class="h3" style="font-size: 23px; margin-top: 6px">E-Commerce Solutions</h3><p class="txt">Amazon, Daraz and Shopify setup, listings and ads.</p>
+<ul class="ticks"><li>Amazon, Daraz &amp; Shopify</li><li>Listings &amp; ads</li><li>Business setup guidance</li></ul>
+<span class="more" style="margin-top: auto; padding-top: 6px">Learn more <span class="ar" aria-hidden="true">→</span></span></a></div>
+<div data-r="" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><span class="small" style="font-weight: 600; margin-right: 6px">Also available:</span>
+<span class="tag">Branding &amp; logo design</span><span class="tag">Websites &amp; apps</span><span class="tag">SEO &amp; Google Ads</span><span class="tag">PR &amp; events</span><span class="tag">AI chatbots &amp; automation</span><span class="tag">Analytics &amp; reporting</span></div>
+</section>
+<section aria-labelledby="aud-h" class="band"><div class="wrap sec" data-car="">
+<div class="secHead"><div><p class="eyebrow">Who we help</p><h2 id="aud-h" class="h2" data-words=""><span class="w"><span>Made</span></span> <span class="w"><span>for</span></span> <span class="w"><span>the</span></span> <span class="w"><span>way</span></span> <span class="w"><span>you</span></span> <span class="w"><span>work</span></span></h2></div>
+<div style="display: flex; gap: 10px" data-r=""><button class="ibtn" type="button" data-prev="" aria-label="Previous" style="width: 50px; height: 50px">←</button><button class="ibtn" type="button" data-next="" aria-label="Next" style="width: 50px; height: 50px">→</button></div></div>
+<div class="car" data-st=""><div class="card s-yt" style="display: flex; flex-direction: column; gap: 14px; min-height: 340px">
+<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.6c1.9.7 3.1 2.5 3.5 5.4"></path></svg></span><h3 class="h3" style="font-size: 23px; margin-top: 6px">YouTubers &amp; creators</h3><p class="txt">Grow your channel without doing everything yourself.</p>
+<ul class="ticks" style="margin-top: auto"><li>Channel management</li><li>Thumbnails &amp; Shorts</li><li>Subtitles in more languages</li></ul></div><div class="card s-sub" style="display: flex; flex-direction: column; gap: 14px; min-height: 340px">
+<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M8 3l4 3 4-3M8 21h8"></path></svg></span><h3 class="h3" style="font-size: 23px; margin-top: 6px">TV channels &amp; media houses</h3><p class="txt">Bring your library online and earn from it.</p>
+<ul class="ticks" style="margin-top: auto"><li>Content aggregation</li><li>YouTube CMS via partner</li><li>VOD marketing</li></ul></div><div class="card s-ecom" style="display: flex; flex-direction: column; gap: 14px; min-height: 340px">
+<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"></path><path d="M4 9v11h16V9"></path><path d="M4 9c0 1.7 1.3 3 3 3s2.7-1.3 2.7-3c0 1.7 1.3 3 2.3 3s2.3-1.3 2.3-3c0 1.7 1 3 2.7 3s3-1.3 3-3"></path></svg></span><h3 class="h3" style="font-size: 23px; margin-top: 6px">Online sellers &amp; exporters</h3><p class="txt">Start selling on Amazon, Daraz or your own store.</p>
+<ul class="ticks" style="margin-top: auto"><li>Account setup</li><li>Product listings</li><li>Ads management</li></ul></div><div class="card s-soc" style="display: flex; flex-direction: column; gap: 14px; min-height: 340px">
+<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span><h3 class="h3" style="font-size: 23px; margin-top: 6px">Brands &amp; SMEs</h3><p class="txt">Reach more customers with one joined-up plan.</p>
+<ul class="ticks" style="margin-top: auto"><li>Social media</li><li>SMS &amp; WhatsApp</li><li>Video content</li></ul></div><div class="card s-dm" style="display: flex; flex-direction: column; gap: 14px; min-height: 340px">
+<span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"></path></svg></span><h3 class="h3" style="font-size: 23px; margin-top: 6px">Filmmakers &amp; producers</h3><p class="txt">Get your film seen, understood and shared.</p>
+<ul class="ticks" style="margin-top: auto"><li>Subtitles &amp; captions</li><li>Trailers &amp; promos</li><li>Distribution support</li></ul></div></div>
+<div style="display: flex; align-items: center; gap: 16px; margin-top: 4px"><div class="carbar" aria-hidden="true"><i></i></div><span class="small">Drag or use the arrows</span></div>
+</div></section>
+<section id="about" aria-labelledby="why-h" class="wrap sec">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; position: sticky; top: 120px"><p class="eyebrow">Why Mehwar</p><h2 id="why-h" class="h2" data-words=""><span class="w"><span>Backed</span></span> <span class="w"><span>by</span></span> <span class="w"><span>SKYLINK</span></span> <span class="w"><span>GROUP.</span></span> <span class="w"><span>Built</span></span> <span class="w"><span>for</span></span> <span class="w"><span>clients</span></span> <span class="w"><span>at</span></span> <span class="w"><span>home</span></span> <span class="w"><span>and</span></span> <span class="w"><span>abroad.</span></span></h2>
+<p class="lead" data-r="" style="margin-top: 20px">We serve clients in Pakistan, the UAE, Saudi Arabia, the UK, the US and Canada, with quotes in your currency and working hours that overlap with yours.</p>
+<div data-r="" style="display: flex; gap: 32px; margin-top: 32px">
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600; color: var(--acc)"><span data-count="6">6</span></p><p class="small" style="margin: 0">services, one team</p></div>
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600; color: var(--acc)"><span data-count="2">2</span></p><p class="small" style="margin: 0">languages: English &amp; Urdu</p></div>
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600; color: var(--acc)"><span data-count="1">1</span></p><p class="small" style="margin: 0">working day to reply</p></div>
+</div></div>
+<div class="grid" data-st="" style="flex: 1 1 520px; min-width: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr))"><div class="card s-br"><div class="ic" style="margin-bottom: 20px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg></div><h3 class="h3" style="margin-bottom: 10px">Everything under one roof</h3><p class="txt">Media, content, channels, SMS and selling online, managed by one team.</p></div><div class="card s-br"><div class="ic" style="margin-bottom: 20px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></div><h3 class="h3" style="margin-bottom: 10px">You own your accounts</h3><p class="txt">Channels, ad accounts and seller accounts stay in your name. Always.</p></div><div class="card s-br"><div class="ic" style="margin-bottom: 20px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><h3 class="h3" style="margin-bottom: 10px">Clear monthly reports</h3><p class="txt">Plain-language reports on what we did, what it achieved and what is next.</p></div><div class="card s-br"><div class="ic" style="margin-bottom: 20px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div><h3 class="h3" style="margin-bottom: 10px">Done by the rules</h3><p class="txt">Consent-based messaging, platform-compliant channels and licensed partners.</p></div></div>
+</div></section>
+<section aria-labelledby="how-h" class="band s-br"><div class="wrap sec">
+<div class="secHead"><div><p class="eyebrow">How we work</p><h2 id="how-h" class="h2" data-words=""><span class="w"><span>From</span></span> <span class="w"><span>first</span></span> <span class="w"><span>call</span></span> <span class="w"><span>to</span></span> <span class="w"><span>first</span></span> <span class="w"><span>results</span></span> <span class="w"><span>in</span></span> <span class="w"><span>four</span></span> <span class="w"><span>steps.</span></span></h2></div></div>
+<div class="stepsw"><span class="line" aria-hidden="true"><i data-draw=""></i></span><ol class="steps" data-st=""><li><div class="num">1</div><h3 class="h3" style="margin-bottom: 8px; font-size: 19px">Free consultation</h3><p class="txt">We learn your goals, audience and budget.</p></li><li><div class="num">2</div><h3 class="h3" style="margin-bottom: 8px; font-size: 19px">Proposal &amp; quote</h3><p class="txt">A written plan with scope, timeline and price.</p></li><li><div class="num">3</div><h3 class="h3" style="margin-bottom: 8px; font-size: 19px">Setup &amp; launch</h3><p class="txt">Accounts, content and campaigns go live.</p></li><li><div class="num">4</div><h3 class="h3" style="margin-bottom: 8px; font-size: 19px">Report &amp; grow</h3><p class="txt">Monthly reports and steady improvement.</p></li></ol></div>
+</div></section>
+<section id="training" aria-labelledby="tr-h" class="wrap sec">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0"><p class="eyebrow">Training &amp; education</p><h2 id="tr-h" class="h2" data-words=""><span class="w"><span>YouTube,</span></span> <span class="w"><span>e-commerce</span></span> <span class="w"><span>and</span></span> <span class="w"><span>digital</span></span> <span class="w"><span>marketing</span></span> <span class="w"><span>courses.</span></span></h2>
+<p class="lead" data-r="" style="margin-top: 18px">Practical courses and workshops for creators, sellers and marketing teams, online or at our Karachi office.</p>
+<div data-r="" style="margin-top: 28px"><a href="#contact" class="btn btn-g" data-mag="">Ask about the next batch <span class="ar" aria-hidden="true">→</span></a></div></div>
+<div data-st="" style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><div class="card s-br" style="padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-radius: 18px"><span style="display: flex; gap: 14px; align-items: center; font-weight: 600"><span class="ic" style="width: 40px; height: 40px; border-radius: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg></span>YouTube channel growth</span><span class="pill">[DURATION]</span></div><div class="card s-br" style="padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-radius: 18px"><span style="display: flex; gap: 14px; align-items: center; font-weight: 600"><span class="ic" style="width: 40px; height: 40px; border-radius: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg></span>Selling on Amazon, eBay and Etsy</span><span class="pill">[DURATION]</span></div><div class="card s-br" style="padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-radius: 18px"><span style="display: flex; gap: 14px; align-items: center; font-weight: 600"><span class="ic" style="width: 40px; height: 40px; border-radius: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg></span>Social media marketing</span><span class="pill">[DURATION]</span></div><div class="card s-br" style="padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-radius: 18px"><span style="display: flex; gap: 14px; align-items: center; font-weight: 600"><span class="ic" style="width: 40px; height: 40px; border-radius: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg></span>Digital marketing essentials</span><span class="pill">[DURATION]</span></div></div>
+</div></section>
+<section aria-labelledby="tease-h" class="wrap" style="padding-bottom: clamp(72px, 9vw, 120px)">
+<p class="eyebrow">Before you decide</p><h2 id="tease-h" class="h2" data-words=""><span class="w"><span>See</span></span> <span class="w"><span>how</span></span> <span class="w"><span>we</span></span> <span class="w"><span>work,</span></span> <span class="w"><span>then</span></span> <span class="w"><span>estimate</span></span> <span class="w"><span>your</span></span> <span class="w"><span>budget</span></span></h2>
+<div class="grid" data-st="" style="margin-top: 40px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr))">
+<a href="work.html" class="card s-sub" style="text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 34px; background: var(--tint); border-color: transparent">
+<span class="pill" style="background: var(--surface); color: var(--ink)">Labelled samples</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600; color: var(--fg)">Work samples</span>
+<span class="txt">Subtitles before and after, a YouTube channel audit, an Amazon listing and a month of social posts.</span><span class="more" style="margin-top: 8px">View samples <span class="ar" aria-hidden="true">→</span></span></a>
+<a href="pricing.html" class="card s-br" style="text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 34px; background: var(--brand-soft); border-color: transparent">
+<span class="pill" style="background: var(--surface)">Takes 1 minute</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600; color: var(--fg)">Price estimator</span>
+<span class="txt">Choose your services and business size to get a suggested package and budget range.</span><span class="more" style="margin-top: 8px">Estimate my budget <span class="ar" aria-hidden="true">→</span></span></a>
+</div></section>
+<section aria-labelledby="faq-h" class="band"><div class="wrap sec" style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 320px; min-width: 0"><p class="eyebrow">FAQ</p><h2 id="faq-h" class="h2" data-words=""><span class="w"><span>Frequently</span></span> <span class="w"><span>asked</span></span> <span class="w"><span>questions.</span></span></h2><p class="txt" data-r="" style="margin-top: 16px">Still unsure? <a href="#contact" style="color: var(--acc); font-weight: 600">Send us a message</a>.</p></div>
+<div data-r="" style="flex: 2 1 560px; min-width: 0"><div class="faq"><details><summary>Can I hire you for just one service?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Start with one service, such as subtitling or channel management, and add more whenever you are ready.</p></details><details><summary>Which languages do you subtitle?<span class="pm" aria-hidden="true"></span></summary><p>English and Urdu, plus [YOUR LANGUAGES]. Every file is checked by a person before delivery.</p></details><details><summary>Do you guarantee views, subscribers or sales?<span class="pm" aria-hidden="true"></span></summary><p>No honest agency can, because platforms and algorithms decide. We guarantee the work, the timeline and transparent reporting.</p></details><details><summary>Can you help me sell on Amazon from Pakistan?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Pakistani sellers can register on Amazon. We set up and manage the account in your name, list your products and run your ads.</p></details><details><summary>How do I pay?<span class="pm" aria-hidden="true"></span></summary><p>Bank transfer in PKR for Pakistani clients, and USD, GBP, AED or SAR for international clients.</p></details></div></div></div></section>
+<section id="contact" aria-labelledby="cta-h" class="wrap sec">
+<div class="ctab" data-r="" style="align-items: flex-start">
+<div class="blob" aria-hidden="true" style="width: 420px; height: 420px; left: -120px; bottom: -160px; background: var(--brand); opacity: 0.18"></div>
+<div style="position: relative; flex: 1 1 380px; min-width: 0">
+<h2 id="cta-h" class="h2" data-words="" style="font-size: clamp(36px, 4.6vw, 60px)"><span class="w"><span>Let’s</span></span> <span class="w"><span>talk</span></span> <span class="w"><span>about</span></span> <span class="w"><span>your</span></span> <span class="w"><span>project.</span></span></h2>
+<p class="lead" style="margin-top: 16px">Free consultation. We reply within one working day.</p>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<p style="margin: 0"><strong>WhatsApp</strong> · [YOUR NUMBER]</p><p style="margin: 0"><strong>Email</strong> · [YOUR EMAIL]</p>
+<p style="margin: 0"><strong>Office</strong> · [YOUR ADDRESS], Karachi</p><p style="margin: 0"><strong>Hours</strong> · Mon–Sat, 10:00–19:00 PKT</p></div></div>
+<div class="card" style="position: relative; flex: 1 1 460px; min-width: 0; padding: clamp(24px, 3vw, 36px); border-radius: 26px">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 16px">
+<h3 class="h3" style="font-size: 22px">Request a free consultation</h3>
+<div style="display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))">
+<label class="fld">Full name<input class="inp" name="name" autocomplete="name" required=""></label>
+<label class="fld">Phone or WhatsApp<input class="inp" name="phone" type="tel" autocomplete="tel" required=""></label>
+<label class="fld">Email<input class="inp" name="email" type="email" autocomplete="email"></label>
+<label class="fld">Service<select class="inp" name="service"><option>Digital Media</option><option>Subtitling &amp; Captioning</option><option>YouTube &amp; VOD</option><option>Social Media</option><option>SMS &amp; WhatsApp Marketing</option><option>E-Commerce Solutions</option><option>Training</option><option>Something else</option></select></label></div>
+<label class="fld">Tell us about your project<textarea class="inp" name="message" rows="4" style="resize: vertical"></textarea></label>
+<label class="chk"><input type="checkbox" required=""><span>I agree that Mehwar may contact me about this request, as described in the <a href="legal.html#privacy" style="color: var(--acc)">privacy policy</a>.</span></label>
+<label class="chk"><input type="checkbox"><span>Optional: send me offers and updates by email or WhatsApp. I can opt out at any time.</span></label>
+<button type="submit" class="btn btn-p" data-mag="" style="align-self: flex-start">Send request <span class="ar" aria-hidden="true">→</span></button>
+</form></sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div role="status" style="padding: 24px 0; text-align: center">
+<div class="ic" style="margin: 0 auto 16px; width: 64px; height: 64px; border-radius: 50%; background: #E4F3EA; color: #2A7F55"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></div>
+<h3 class="h3" style="font-size: 22px">Thank you. We’ve got your request.</h3><p class="txt" style="margin-top: 8px">Our team will contact you within one working day.</p></div></sc-if>
+</div></div></section>
+</main>
+<footer class="ftr"><div class="wrap" style="padding-top: 64px; padding-bottom: 28px"><div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between"><div style="flex: 1 1 280px; min-width: 0"><a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; color: var(--fg); background: none"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="16" cy="16" r="5" fill="var(--brand)"></circle><path d="M16 2v9M16 21v9M2 16h9M21 16h9" stroke="currentColor" stroke-width="2"></path></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">Mehwar</span></a><p style="margin: 14px 0 0; font-size: 15px; line-height: 1.6; max-width: 300px">A 360° digital media agency by SKYLINK GROUP, based in Karachi, Pakistan.</p><p style="margin: 16px 0 0; font-size: 15px; line-height: 1.8">[YOUR ADDRESS], Karachi<br>[YOUR EMAIL]<br>[YOUR NUMBER]</p></div><div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px"><p style="margin: 0 0 6px; color: var(--fg); font-weight: 600">Services</p><a href="digitalmedia.html" style="align-self: flex-start">Digital Media</a><a href="subtitling.html" style="align-self: flex-start">Subtitling</a><a href="youtube.html" style="align-self: flex-start">YouTube &amp; VOD</a><a href="social.html" style="align-self: flex-start">Social Media</a><a href="sms.html" style="align-self: flex-start">SMS &amp; WhatsApp</a><a href="ecommerce.html" style="align-self: flex-start">E-Commerce</a></div><div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px"><p style="margin: 0 0 6px; color: var(--fg); font-weight: 600">Company</p><a href="about.html" style="align-self: flex-start">About</a><a href="work.html" style="align-self: flex-start">Work samples</a><a href="pricing.html" style="align-self: flex-start">Pricing</a><a href="blog.html" style="align-self: flex-start">Blog</a><a href="index.html#contact" style="align-self: flex-start">Contact</a></div><div style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px"><p style="margin: 0 0 6px; color: var(--fg); font-weight: 600">Legal</p><a href="legal.html#privacy" style="align-self: flex-start">Privacy policy</a><a href="legal.html#terms" style="align-self: flex-start">Terms of service</a><a href="legal.html#messaging" style="align-self: flex-start">Messaging consent</a></div></div><div style="margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--t3)"><span>© 2026 Mehwar, a SKYLINK GROUP company.</span><span>Made in Karachi</span></div></div></footer>
+<div class="floats">
+<sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
+<div class="chatp" role="dialog" aria-label="Chat assistant">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 18px; background: var(--brand-soft)">
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 16px">Mehwar assistant</p><p style="margin: 2px 0 0; font-size: 12px; color: var(--t2)">Quick answers from this website</p></div>
+<button class="ibtn" type="button" onClick="{{ toggleChat }}" aria-label="Close chat" style="width: 38px; height: 38px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div class="chatlog" aria-live="polite"><sc-for list="{{ chatMsgs }}" as="m" hint-placeholder-count="2"><div class="msg" style="align-self: {{ m.align }}; background: {{ m.bg }}; color: {{ m.fg }}">{{ m.text }}</div></sc-for></div>
+<div style="padding: 12px 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px">
+<button class="qr" type="button" onClick="{{ askServices }}">Your services</button><button class="qr" type="button" onClick="{{ askPrices }}">Prices</button>
+<button class="qr" type="button" onClick="{{ askLanguages }}">Subtitle languages</button><button class="qr" type="button" onClick="{{ askHuman }}">Talk to a person</button></div>
+<a href="index.html#contact" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; background: #2FBF6B; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px">Continue on WhatsApp</a>
+</div></sc-if>
+<button class="fbtn chatb" type="button" data-mag="" onClick="{{ toggleChat }}" aria-expanded="{{ chatExpanded }}" aria-label="Open chat assistant"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9.5h8M8 12.5h5"></path></svg></button>
+<a class="fbtn wa" data-mag="" href="index.html#contact" aria-label="Chat with us on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .9a4 4 0 0 1-2.2-2.2l.9-1-1-2z"></path></svg></a>
+</div>
+</div>
+</template>
+<script src="../libs/gsap.min.js"></script>
+<script src="../libs/ScrollTrigger.min.js"></script>
+<script src="../libs/lenis.min.js"></script>
+<script src="../libs/morphdom.min.js"></script>
+<script src="../libs/dc-lite.js"></script>
+<script>window.__DC_PROPS = {"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":7720}};</script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sent: false, menuOpen: false, chatOpen: false, chat: [{ who: 'bot', text: 'Hi! I am the Mehwar assistant. What can I help you with?' }],  theme: Component.savedTheme() || (props.theme === 'dark' ? 'dark' : 'light') };
+    this.setRoot = (el) => { this.root = el; };
+  }
+  static savedTheme() { try { const t = window.localStorage.getItem('mehwar-theme'); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } }
+  setTheme(t) { this.setState({ theme: t }); try { window.localStorage.setItem('mehwar-theme', t); } catch (e) {} try { if (this.bc) this.bc.postMessage(t); } catch (e) {} }
+  componentDidMount() {
+    this.onStorage = (e) => { if (e.key === 'mehwar-theme' && (e.newValue === 'dark' || e.newValue === 'light') && e.newValue !== this.state.theme) this.setState({ theme: e.newValue }); };
+    window.addEventListener('storage', this.onStorage);
+    try { this.bc = new BroadcastChannel('mehwar-theme'); this.bc.onmessage = (e) => { if ((e.data === 'dark' || e.data === 'light') && e.data !== this.state.theme) this.setState({ theme: e.data }); }; } catch (e) { this.bc = null; }
+    this.themePoll = setInterval(() => { const t = Component.savedTheme(); if (t && t !== this.state.theme) this.setState({ theme: t }); }, 1000);
+    if (window.gsap && window.ScrollTrigger) this.initMotion();
+    else { let n = 0; this.poll = setInterval(() => { if ((window.gsap && window.ScrollTrigger) || ++n > 50) { clearInterval(this.poll); this.poll = null; this.initMotion(); } }, 100); }
+  }
+  componentWillUnmount() {
+    window.removeEventListener('storage', this.onStorage);
+    try { if (this.bc) this.bc.close(); } catch (e) {}
+    clearInterval(this.themePoll); if (this.poll) clearInterval(this.poll);
+    if (this.io) this.io.disconnect(); (this.offs || []).forEach((f) => f()); this.offs = [];
+    if (this.ctx) this.ctx.revert(); if (this.stackTimer) clearInterval(this.stackTimer);
+    if (this.lenis) { this.lenis.destroy(); this.lenis = null; }
+    if (this.mq && this.onMq) this.mq.removeEventListener('change', this.onMq);
+  }
+  on(el, ev, fn, opt) { el.addEventListener(ev, fn, opt); (this.offs = this.offs || []).push(() => el.removeEventListener(ev, fn, opt)); }
+  initMotion() {
+    const root = this.root; const g = window.gsap, ST = window.ScrollTrigger;
+    if (!root) { if ((this.tries = (this.tries || 0) + 1) < 30) setTimeout(() => this.initMotion(), 100); return; }
+    this.setupCarousels(root);
+    if (!g || !ST) return;
+    if (!this.mq) { this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+      this.onMq = (e) => { if (e.matches && this.ctx) { this.ctx.revert(); this.ctx = null; } }; this.mq.addEventListener('change', this.onMq); }
+    if (this.mq.matches) return;
+    g.registerPlugin(ST);
+    const de = document.scrollingElement || document.documentElement;
+    if (window.Lenis && de.scrollHeight > window.innerHeight + 40 && window.self === window.top) {
+      try { this.lenis = new window.Lenis({ duration: 1.1, smoothWheel: true }); this.lenis.on('scroll', ST.update);
+        this.lenisTick = (t) => this.lenis && this.lenis.raf(t * 1000); g.ticker.add(this.lenisTick); g.ticker.lagSmoothing(0);
+        this.offs = this.offs || []; this.offs.push(() => g.ticker.remove(this.lenisTick)); } catch (e) { this.lenis = null; }
+    }
+    this.ctx = g.context(() => {
+      const E = 'power3.out';
+      g.from(root.querySelectorAll('[data-hero] .w>span'), { yPercent: 110, duration: 1, ease: 'power4.out', stagger: 0.035, delay: 0.1, clearProps: 'transform' });
+      g.from(root.querySelectorAll('[data-hf]'), { y: 22, opacity: 0, filter: 'blur(6px)', duration: 0.9, ease: E, stagger: 0.08, delay: 0.35, clearProps: 'transform,opacity,filter' });
+      const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting && en.target.__tw) { en.target.__tw.play(); io.unobserve(en.target); } }), { threshold: 0.12 });
+      this.io = io;
+      root.querySelectorAll('[data-words]').forEach((h) => { h.__tw = g.from(h.querySelectorAll('.w>span'), { yPercent: 110, duration: 0.9, ease: 'power4.out', stagger: 0.03, paused: true, clearProps: 'transform' }); io.observe(h); });
+      root.querySelectorAll('[data-r]').forEach((el) => { el.__tw = g.from(el, { y: 34, opacity: 0, filter: 'blur(6px)', duration: 0.9, ease: E, paused: true, clearProps: 'transform,opacity,filter' }); io.observe(el); });
+      root.querySelectorAll('[data-st]').forEach((grp) => { grp.__tw = g.from(grp.children, { y: 40, opacity: 0, filter: 'blur(6px)', duration: 0.85, ease: E, stagger: 0.08, paused: true, clearProps: 'transform,opacity,filter' }); io.observe(grp); });
+      root.querySelectorAll('[data-draw]').forEach((el) => { el.__tw = g.fromTo(el, { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: 'power2.inOut', paused: true }); io.observe(el); });
+      root.querySelectorAll('[data-count]').forEach((el) => { const to = +el.getAttribute('data-count'); const o = { v: 0 }; el.__tw = g.to(o, { v: to, duration: 1.4, ease: 'power2.out', paused: true, onUpdate: () => { el.textContent = Math.round(o.v); } }); io.observe(el); });
+      const bar = root.querySelector('.prog'); if (bar) g.fromTo(bar, { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
+      const hdr = root.querySelector('[data-header]'); if (hdr) ST.create({ start: 24, end: 'max', toggleClass: { targets: hdr, className: 'is-scrolled' } });
+    }, root);
+    this.setupStack(root, g);
+    const on = this.on.bind(this);
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const dot = root.querySelector('.cur-dot'), ring = root.querySelector('.cur-ring');
+      if (dot && ring) {
+        const dx = g.quickTo(dot, 'x', { duration: 0.08 }), dy = g.quickTo(dot, 'y', { duration: 0.08 });
+        const rx = g.quickTo(ring, 'x', { duration: 0.4, ease: 'power3.out' }), ry = g.quickTo(ring, 'y', { duration: 0.4, ease: 'power3.out' });
+        const sel = 'a, button, summary, label, .card, [data-car] .car';
+        on(window, 'pointermove', (e) => { if (e.pointerType !== 'mouse') return; root.classList.add('cur-on'); dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY);
+          const over = e.target.closest && e.target.closest(sel);
+          if (over && !ring.classList.contains('is-hover')) { ring.classList.add('is-hover'); g.to(ring, { scale: 1.6, duration: 0.35, ease: 'power3.out' }); }
+          else if (!over && ring.classList.contains('is-hover')) { ring.classList.remove('is-hover'); g.to(ring, { scale: 1, duration: 0.35, ease: 'power3.out' }); } });
+        on(window, 'pointerdown', () => g.to(ring, { scale: 0.8, duration: 0.15 }));
+        on(window, 'pointerup', () => g.to(ring, { scale: ring.classList.contains('is-hover') ? 1.6 : 1, duration: 0.35, ease: 'back.out(2)' }));
+        on(document, 'pointerleave', () => root.classList.remove('cur-on'));
+        this.offs.push(() => root.classList.remove('cur-on'));
+      }
+      root.querySelectorAll('.card').forEach((el) => on(el, 'pointermove', (e) => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
+      root.querySelectorAll('[data-mag]').forEach((el) => { const mx = g.quickTo(el, 'x', { duration: 0.5, ease: 'power3.out' }), my = g.quickTo(el, 'y', { duration: 0.5, ease: 'power3.out' });
+        on(el, 'pointermove', (e) => { const r = el.getBoundingClientRect(); mx((e.clientX - r.left - r.width / 2) * 0.25); my((e.clientY - r.top - r.height / 2) * 0.3); });
+        on(el, 'pointerleave', () => { mx(0); my(0); }); });
+      const hero = root.querySelector('[data-hero]'); const blobs = root.querySelectorAll('[data-hero] .blob');
+      if (hero && blobs.length) { const bx = Array.from(blobs).map((b) => g.quickTo(b, 'x', { duration: 1.4, ease: 'power3.out' })), by = Array.from(blobs).map((b) => g.quickTo(b, 'y', { duration: 1.4, ease: 'power3.out' }));
+        on(hero, 'pointermove', (e) => { const r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; bx.forEach((f, i) => f(x * (50 + i * 30))); by.forEach((f, i) => f(y * (50 + i * 30))); }); }
+    }
+    setTimeout(() => { try { ST.refresh(); } catch (e) {} }, 400);
+  }
+  setupStack(root, g) {
+    const st = root.querySelector('[data-stack]'); if (!st || st.__done) return; st.__done = true;
+    const cards = Array.from(st.querySelectorAll('.sc')); const dots = Array.from(root.querySelectorAll('[data-stack-dots] i'));
+    let order = cards.map((c, i) => i); const n = cards.length;
+    const place = (anim) => order.forEach((ci, pos) => { const c = cards[ci]; const v = { y: pos * 22, scale: 1 - pos * 0.06, opacity: pos > 3 ? 0 : 1 - pos * 0.18, zIndex: n - pos };
+      if (anim) g.to(c, Object.assign({ duration: 0.8, ease: 'power3.inOut' }, v)); else g.set(c, v); });
+    const mark = () => dots.forEach((d, i) => d.classList.toggle('on', i === order[0]));
+    place(false); mark();
+    const next = () => { const front = cards[order[0]];
+      g.to(front, { y: -60, opacity: 0, scale: 1.04, duration: 0.5, ease: 'power2.in', onComplete: () => { order.push(order.shift()); g.set(front, { zIndex: 0 }); place(true); mark(); } }); };
+    let paused = false;
+    this.on(st, 'pointerenter', () => { paused = true; }); this.on(st, 'pointerleave', () => { paused = false; });
+    this.stackTimer = setInterval(() => { if (!paused && !document.hidden) next(); }, 2800);
+  }
+  setupCarousels(root) {
+    root.querySelectorAll('[data-car]').forEach((wrap) => {
+      if (wrap.__done) return; wrap.__done = true;
+      const tr = wrap.querySelector('.car'); const fill = wrap.querySelector('.carbar>i'); if (!tr) return;
+      const upd = () => { if (!fill) return; const w = tr.clientWidth / tr.scrollWidth; const p = tr.scrollLeft / Math.max(1, tr.scrollWidth - tr.clientWidth);
+        fill.style.width = (w * 100) + '%'; fill.style.transform = 'translateX(' + (p * (1 / w - 1) * 100) + '%)'; };
+      const step = () => { const c = tr.children[0]; return c ? c.getBoundingClientRect().width + 20 : 300; };
+      const p = wrap.querySelector('[data-prev]'), n = wrap.querySelector('[data-next]');
+      if (p) this.on(p, 'click', () => tr.scrollBy({ left: -step(), behavior: 'smooth' }));
+      if (n) this.on(n, 'click', () => tr.scrollBy({ left: step(), behavior: 'smooth' }));
+      this.on(tr, 'scroll', upd, { passive: true }); this.on(window, 'resize', upd); upd(); setTimeout(upd, 300);
+      let down = false, sx = 0, sl = 0, moved = false;
+      this.on(tr, 'pointerdown', (e) => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = tr.scrollLeft; });
+      this.on(window, 'pointermove', (e) => { if (!down) return; const d = e.clientX - sx; if (Math.abs(d) > 5) { moved = true; tr.classList.add('dragging'); } tr.scrollLeft = sl - d; });
+      this.on(window, 'pointerup', () => { if (!down) return; down = false; if (moved) { const s = step(); tr.classList.remove('dragging'); tr.scrollTo({ left: Math.round(tr.scrollLeft / s) * s, behavior: 'smooth' }); } });
+      this.on(tr, 'click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+    });
+  }
+  pushChat(q, a) { this.setState({ chat: this.state.chat.concat([{ who: 'me', text: q }, { who: 'bot', text: a }]) }); }
+
+  renderVals() {
+    return {
+      setRoot: this.setRoot, theme: this.state.theme,
+      isDark: this.state.theme === 'dark' ? 'true' : 'false', darkOn: this.state.theme === 'dark', lightOn: this.state.theme !== 'dark',
+      themeLabel: this.state.theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme',
+      toggleTheme: () => this.setTheme(this.state.theme === 'dark' ? 'light' : 'dark'),
+      menuOpen: this.state.menuOpen, menuExpanded: this.state.menuOpen ? 'true' : 'false',
+      openMenu: () => this.setState({ menuOpen: true }), closeMenu: () => this.setState({ menuOpen: false }),
+      chatOpen: this.state.chatOpen, chatExpanded: this.state.chatOpen ? 'true' : 'false',
+      toggleChat: () => this.setState({ chatOpen: !this.state.chatOpen }),
+      chatMsgs: this.state.chat.map((m) => ({ text: m.text, align: m.who === 'me' ? 'flex-end' : 'flex-start', bg: m.who === 'me' ? 'var(--brand)' : 'var(--band)', fg: m.who === 'me' ? 'var(--brand-ink)' : 'var(--fg)' })),
+      askServices: () => this.pushChat('What services do you offer?', 'We offer six services:\n• Digital Media\n• Subtitling & Captioning\n• YouTube & VOD\n• Social Media Marketing\n• SMS & WhatsApp Marketing\n• E-Commerce Solutions\nOpen the menu to see each one in detail.'),
+      askPrices: () => this.pushChat('How much do you charge?', 'It depends on what you need. Try the price estimator on our Pricing page, or ask for a free quote and we will reply within one working day.'),
+      askLanguages: () => this.pushChat('Which languages do you subtitle?', 'English and Urdu, plus [YOUR LANGUAGES]. A person checks every file before delivery.'),
+      askHuman: () => this.pushChat('I want to talk to a person.', 'Of course. Tap "Continue on WhatsApp" below. Our team replies Monday to Saturday, 10:00 to 19:00 Pakistan time.'),
+
+      sent: this.state.sent, notSent: !this.state.sent,
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+
+DCLite.mount(Component);
+</script>
+<script src="../switcher.js" data-version="v2" data-page="index.html"></script>
+</body>
+</html>

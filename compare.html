@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare V1 and V2</title>
+<meta name="claude:search" content="Side-by-side comparison of two designs of the Mehwar agency website. Pick a page and see version 1 Classic next to version 2 Soft, with pages kept in sync.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1EEE9,#0E1013);--bar:light-dark(#FFFFFF,#1A1D22);--ink:light-dark(#1F2328,#EDEBE6);--t2:light-dark(#4A5058,#C3C6CC);--line:light-dark(#E3DDD4,#2A2E35);--brand:#F2804F}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,system-ui,sans-serif;display:flex;flex-direction:column}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:10px 16px;background:var(--bar);border-bottom:1px solid var(--line)}
+.bar a,.bar button,.bar select,.bar label{font:600 14px Inter,sans-serif;color:var(--ink)}
+.bar a{text-decoration:none;padding:8px 10px;border-radius:10px}.bar a:hover{background:var(--bg)}
+select,button{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bar);padding:0 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#1F2328}
+.sp{flex:1}
+.tabs{display:none;gap:6px}
+.panes{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;min-height:0}
+.pane{display:flex;flex-direction:column;background:var(--bar);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:0}
+.pane h2{margin:0;padding:10px 14px;font-size:14px;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+.pane h2 a{color:var(--t2);font-weight:500}
+iframe{flex:1;width:100%;border:0;background:#fff}
+@media (max-width:820px){.panes{grid-template-columns:1fr}.tabs{display:flex}.pane.off{display:none}}
+:focus-visible{outline:2.5px solid var(--brand);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">
+<a href="index.html">← All versions</a>
+<label for="pg">Page</label><select id="pg"></select>
+<label><input type="checkbox" id="sync" checked> Keep pages in sync</label>
+<span class="sp"></span>
+<div class="tabs" role="group" aria-label="Show version"><button id="t1" aria-pressed="true">V1</button><button id="t2" aria-pressed="false">V2</button></div>
+</div>
+<div class="panes">
+<section class="pane" id="p1"><h2><span>V1 Classic</span><a id="o1" href="v1/index.html">Open full page ↗</a></h2><iframe id="f1" title="V1 Classic"></iframe></section>
+<section class="pane" id="p2"><h2><span>V2 Soft</span><a id="o2" href="v2/index.html">Open full page ↗</a></h2><iframe id="f2" title="V2 Soft"></iframe></section>
+</div>
+<script>
+{
+const pages=[['Home','index'],['YouTube & VOD','youtube'],['Subtitling','subtitling'],['E-Commerce','ecommerce'],['SMS & WhatsApp','sms'],['Social Media','social'],['Digital Media','digitalmedia'],['Work samples','work'],['Pricing estimator','pricing'],['About','about'],['Blog','blog'],['Blog article','article'],['Legal (draft)','legal']];
+const $=id=>document.getElementById(id), pg=$('pg'), f1=$('f1'), f2=$('f2');
+pg.innerHTML=pages.map(([n,f])=>`<option value="${f}">${n}</option>`).join('');
+const known=new Set(pages.map(p=>p[1]));
+let cur='';
+const show=(p)=>{ if(!known.has(p)) p='index'; if(p===cur) return; cur=p; pg.value=p;
+  f1.src=`v1/${p}.html?embed=1`; f2.src=`v2/${p}.html?embed=1`; $('o1').href=`v1/${p}.html`; $('o2').href=`v2/${p}.html`;
+  if(location.hash.slice(1)!==p) history.replaceState(null,'','#'+p); };
+pg.addEventListener('change',()=>show(pg.value));
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+const nameOf=(fr)=>{ try{ return fr.contentWindow.location.pathname.split('/').pop().replace('.html',''); }catch(e){ return null; } };
+const follow=(from,to,ver)=>from.addEventListener('load',()=>{ const n=nameOf(from); if(!n||!known.has(n)) return;
+  if(n!==cur){ cur=n; pg.value=n; history.replaceState(null,'','#'+n); $('o1').href=`v1/${n}.html`; $('o2').href=`v2/${n}.html`;
+    if($('sync').checked && nameOf(to)!==n) to.src=`${ver}/${n}.html?embed=1`; } });
+follow(f1,f2,'v2'); follow(f2,f1,'v1');
+const tab=(a)=>{ $('t1').setAttribute('aria-pressed',a===1); $('t2').setAttribute('aria-pressed',a===2); $('p1').classList.toggle('off',a!==1); $('p2').classList.toggle('off',a!==2); };
+$('t1').onclick=()=>tab(1); $('t2').onclick=()=>tab(2);
+if(matchMedia('(max-width:820px)').matches) tab(1);
+show(location.hash.slice(1)||'index');
+}
+</script>
+</body>
+</html>
